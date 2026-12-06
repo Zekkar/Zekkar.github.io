@@ -12,7 +12,7 @@ title: 每週策略
 | [{{ w.week }}]({{ w.url | relative_url }}) | {{ w.period }} | {{ w.theme }} | {{ w.paths }} | {{ w.result }} | {{ w.zb_range }} | {{ w.zb_close }} | {{ w.jpy_range }} | {{ w.jpy_close }} |
 {%- endfor %}
 
-**路徑定義**：路徑一＝通膨回溫（鷹）、路徑二＝符合預期、路徑三＝通膨降溫（鴿）；尾部＝干預或股債金同跌。
+**路徑定義**：路徑一＝通膨回溫（鷹）、路徑二＝符合預期、路徑三＝通膨降溫（鴿）；尾部＝股債同跌（含干預放大）。
 
 > 本頁是個人研究與追蹤紀錄，不構成任何投資建議。
 {: .prompt-warning }
