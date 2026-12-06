@@ -1,0 +1,11 @@
+# 每週策略記分資料：每週新增一筆，週末回填 result／*_close
+- week: "2026-W50"
+  period: "12/7–12/11"
+  theme: "Fed 升息＋CPI 週"
+  url: "/posts/weekly-strategy-2026-w50/"
+  paths: "36%／27%／36%"
+  result: "待 12/12 回填"
+  zb_range: "104.77–107.73"
+  zb_close: ""
+  jpy_range: "159.54–161.87"
+  jpy_close: ""
