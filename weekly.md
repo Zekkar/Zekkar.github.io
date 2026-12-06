@@ -1,7 +1,6 @@
 ---
 layout: page
-icon: fas fa-chess-board
-order: 5
+permalink: /weekly/
 title: 每週策略
 ---
 
