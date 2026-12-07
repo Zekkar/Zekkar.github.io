@@ -1,7 +1,7 @@
 ---
 title: "每週策略 2026-W50：Fed 升息＋CPI 週，美國利率牽動的跨資產路徑"
 date: 2026-12-06 22:30:00 +0800
-last_modified_at: 2026-12-07 12:00:00 +0800
+last_modified_at: 2026-12-07 12:30:00 +0800
 categories: [每週策略]
 tags: [每週策略, 美債, 美股, 黃金, 日圓, FOMC, CPI, 相關性]
 description: "12/7–12/11：Fed 升息已定價，核心 CPI 決定美國利率方向。日圓日線跟著美債走（相關 −0.56），股、金跟美債的相關弱；偏熱通膨時傳統避險都失效。附相關矩陣、壓力日避險、每日堆疊計分、執行計畫與記分卡。"
@@ -14,7 +14,7 @@ toc: true
 
 ## 本週一頁看懂
 
-<div class="ws-fig" style="overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.2rem 0;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 236" role="img" aria-label="本週主軸與四條路徑機率" style="width:100%;min-width:640px;height:auto;display:block;" font-family="system-ui,-apple-system,'Segoe UI','Noto Sans TC','Microsoft JhengHei',sans-serif"><title>本週主軸與四條路徑機率</title><rect x="0.0" y="0.0" width="800.0" height="236.0" rx="12" fill="#1a1a19"/><text x="24.0" y="38.0" font-size="19" fill="#f0efec" text-anchor="start" font-weight="bold">2026-W50｜12/7–12/11 本週主軸</text><text x="24.0" y="70.0" font-size="13.5" fill="#c3c2b7" text-anchor="start" font-weight="normal">① Fed 12/9 升一碼已 100% 定價；真正的開關是 12/10 21:30 核心 CPI（0.2% 是分水嶺）</text><text x="24.0" y="94.0" font-size="13.5" fill="#c3c2b7" text-anchor="start" font-weight="normal">② 美國利率是主軸：日圓日線跟著美債走（相關 −0.56）；股、金跟美債的相關弱</text><text x="24.0" y="118.0" font-size="13.5" fill="#c3c2b7" text-anchor="start" font-weight="normal">③ 偏熱通膨日，美債、日圓、黃金都擋不住股市下跌（11/10）；四個壓力日只有 VIX 三次有效</text><g><title>路徑一 通膨回溫：約 36%</title><rect x="24.0" y="150.0" width="271.5" height="34.0" rx="4" fill="#d95926"/><text x="160.7" y="172.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">路徑一 通膨回溫 36%</text></g><g><title>路徑二 符合預期：約 27%</title><rect x="297.5" y="150.0" width="203.1" height="34.0" rx="4" fill="#199e70"/><text x="400.0" y="172.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">路徑二 符合預期 27%</text></g><g><title>路徑三 通膨降溫：約 36%</title><rect x="502.5" y="150.0" width="271.5" height="34.0" rx="4" fill="#3987e5"/><text x="639.3" y="172.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">路徑三 通膨降溫 36%</text></g><text x="24.0" y="210.0" font-size="13" fill="#d03b3b" text-anchor="start" font-weight="normal">⚠</text><text x="42.0" y="210.0" font-size="12.5" fill="#c3c2b7" text-anchor="start" font-weight="normal">尾部（含在路徑一內，&lt; 10%）：鷹派疊加 → 30 年殖利率破 5.50% → 股債同跌；日圓到干預線會放大</text><text x="24.0" y="228.0" font-size="11" fill="#898781" text-anchor="start" font-weight="normal">機率依據：2026 年 11 次核心 CPI 對預期的偏差（高於預期 4 次／符合 3 次／低於 4 次）</text></svg></div>
+<div class="ws-fig" style="overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.2rem 0;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 236" role="img" aria-label="本週主軸與四條路徑機率" style="width:100%;min-width:640px;height:auto;display:block;" font-family="system-ui,-apple-system,'Segoe UI','Noto Sans TC','Microsoft JhengHei',sans-serif"><title>本週主軸與四條路徑機率</title><rect x="0.0" y="0.0" width="800.0" height="236.0" rx="12" fill="#1a1a19"/><text x="24.0" y="38.0" font-size="19" fill="#f0efec" text-anchor="start" font-weight="bold">2026-W50｜12/7–12/11 本週主軸</text><text x="24.0" y="70.0" font-size="13.5" fill="#c3c2b7" text-anchor="start" font-weight="normal">① Fed 12/9 升一碼已 100% 定價；真正的開關是 12/10 21:30 核心 CPI（0.2% 是分水嶺）</text><text x="24.0" y="94.0" font-size="13.5" fill="#c3c2b7" text-anchor="start" font-weight="normal">② 美國利率是主軸：日圓日線跟著美債走（相關 −0.56）；股、金跟美債的相關弱</text><text x="24.0" y="118.0" font-size="13.5" fill="#c3c2b7" text-anchor="start" font-weight="normal">③ 偏熱通膨日，美債、日圓、黃金都擋不住股市下跌（11/10）；四個壓力日只有 VIX 三次有效</text><g><title>路徑一 通膨回溫：約 39%</title><rect x="24.0" y="150.0" width="291.3" height="34.0" rx="4" fill="#d95926"/><text x="170.6" y="172.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">路徑一 通膨回溫 39%</text></g><g><title>路徑二 符合預期：約 27%</title><rect x="317.3" y="150.0" width="201.0" height="34.0" rx="4" fill="#199e70"/><text x="418.8" y="172.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">路徑二 符合預期 27%</text></g><g><title>路徑三 通膨降溫：約 34%</title><rect x="520.3" y="150.0" width="253.7" height="34.0" rx="4" fill="#3987e5"/><text x="648.2" y="172.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">路徑三 通膨降溫 34%</text></g><text x="24.0" y="210.0" font-size="13" fill="#d03b3b" text-anchor="start" font-weight="normal">⚠</text><text x="42.0" y="210.0" font-size="12.5" fill="#c3c2b7" text-anchor="start" font-weight="normal">尾部（含在路徑一內，&lt; 10%）：鷹派疊加 → 30 年殖利率破 5.50% → 股債同跌；日圓到干預線會放大</text><text x="24.0" y="228.0" font-size="11" fill="#898781" text-anchor="start" font-weight="normal">機率（12/7 修正，原 36／27／36）：2026 年核心 CPI 偏差基準率 n=11，中心改用克里夫蘭聯準會即時預估 0.21%</text></svg></div>
 
 ## 現況：四個市場站在哪裡
 
@@ -38,7 +38,7 @@ toc: true
 - **需求沒有跟著非農轉弱**：ISM 服務業新訂單 61.9（前月 55.9）；就業分項 48.9 回到收縮，跟非農 −6K 一致。合起來是「雇用弱、需求強」，非農爆冷不能直接讀成景氣轉差。
 - **物價面往降溫走**：ISM 物價分項 73.0 → 68.5；密大一年期通膨預期 3.7% → 3.5%、長期 3.3% → 3.2%。方向上符合路徑三「通膨冷、成長穩」的條件。
 - **市場幾乎沒反應**：ISM 明顯優於預期，30 分鐘 ZB 0.00%、ES +0.08%，跟偏熱 CPI 的 ZB −0.6～−1.35% 差一個量級。債市只看 CPI，這兩個數據沒有改變本週的定價。
-- **機率與落點不改**：路徑機率依據是核心 CPI 偏差的基準率；ISM 物價分項、密大通膨預期對下個月核心 CPI 沒有可算的預測紀錄（系統沒有這兩個序列的歷史），所以維持 36／27／36，記分照 12/6 的版本。
+- **對路徑的影響**：ISM 物價分項、密大通膨預期對下個月核心 CPI 沒有可算的預測紀錄（系統沒有這兩個序列的歷史），不直接改機率；機率的修正見下方「四條路徑」的 12/7 修正。
 
 ## 主軸：美國利率怎麼傳到各資產
 
@@ -103,9 +103,29 @@ toc: true
 
 ## 四條路徑
 
-**機率依據**：2026 年 11 次核心 CPI 月增對預期的偏差，高於 4 次、符合 3 次、低於 4 次；最近三個月連續高 0.1，但 n=3 不能當成偏熱的依據。點陣圖沒有可算的基準率，只用來在計分時加減分。
+**機率依據**：2026 年 11 次核心 CPI 月增對預期的偏差，高於 4 次、符合 3 次、低於 4 次；最近三個月連續高 0.1。點陣圖沒有可算的基準率，只用來在計分時加減分。12/6 發文時是 36／27／36，12/7 依下面的新資訊修正。
 
-### 路徑一：通膨回溫（約 36%）
+### 12/7 修正：一 39%／二 27%／三 34%
+
+| 新資訊（12/6 發文時沒用到） | 指向 | 怎麼用 |
+|---|---|---|
+| 克里夫蘭聯準會即時預估：11 月核心 CPI 0.21%、整體 −0.06%（12/4 更新） | 中心略高於 0.2% | 當成分布中心 |
+| 前三個月核心都比預期高 0.1 | 偏熱 | 2026 年偏差的一階自相關 +0.17（n=10），推得下月偏差 +0.01，跟上一列一致 |
+| ISM 物價分項 73.0 → 68.5、密大一年期通膨預期 3.7% → 3.5% | 偏冷 | 對下個月核心 CPI 沒有可算的預測紀錄，不加權 |
+| FedWatch（12/7 查）：12 月升一碼 94.9%、升兩碼 5.1%；1 月累計升到 4.25% 以上 70.5%；2027 年底隱含約 4.66% | 跟 12/6 相同 | 點陣圖計分門檻不變 |
+
+- **算法**：把核心 CPI 月增（四捨五入前）看成常態分布，中心 0.21%；標準差用 2026 年「符合預期 3／11」反推，約 0.14 個百分點。≥ 0.25% 會進位成 0.3%（路徑一），< 0.15% 是 0.1% 以下（路徑三）。同一個算法把中心放在 0.20%，會還原原本的 36／27／36。
+- **改了多少**：路徑一 +3、路徑三 −2 個百分點，小於 11 個樣本本身的誤差；偏冷的 ISM、密大在另一邊，但沒有紀錄可加權。讀成「仍是三分天下、略偏熱」，不是方向改變。
+- **記分**：記分卡兩個版本都記（12/6 原版、12/7 修正），週末一起對答案。
+
+**路徑內的預期更新**
+
+- **路徑三的股市反應更可信**：ISM 新訂單 61.9 表示需求還強，偏冷 CPI 比較不會被讀成「成長轉差」（12/4 非農日 ES 跌 1.6% 的型態）。落點不改。
+- **路徑一的鷹派強度（判斷）**：需求強加上核心偏熱，點陣圖往 4.875% 以上的理由變多；尾部清單照舊。
+- **週一亞洲盤**（台北 12/7 約 11:10，CNBC 延遲報價，對 12/4 美東 17:00 系統快照）：ZB 105.91（−0.32%）、USD/JPY 160.95（+0.15%）、GC 3,805（−0.29%），ES、NQ 持平。日銀升息報導後日圓沒有走強，跟著美債走弱；依 ZB 換算 USD/JPY 應 +0.09%，實際 +0.15%，方向一致。這是平常的反向型態（ZB 跌、日圓弱），不是尾部清單的「日圓升、美債也跌」。
+- **落點不改**：亞洲盤只是盤中價；12/8 06:00 堆疊計分第 1 格用週一收盤記分（目前 105.91，在 105.59–106.91 之間，暫為 0 分）。
+
+### 路徑一：通膨回溫（約 39%，12/6 原 36%）
 - **觸發**：核心 CPI ≥ 0.3%；點陣圖偏鷹或 30 年標售疲弱會加強。
 - **走法**：週二、三美債標售偏弱，ZB 先往 105.5 靠 → 週四 03:00 升一碼、點陣圖偏鷹，ZB 再小跌 → 21:30 CPI 偏熱，ZB 30 分鐘 −0.6～−1.4%、NQ −1%、黃金 −0.5～−1.3%，日圓跟著走弱（USD/JPY +0.2～+0.3%）→ 週五 30 年增發在高殖利率下承接。
 - **落點**：30 年 5.45–5.50%（ZB 104.0–104.9）、ES 7,100–7,230、GC 3,660–3,760、VIX 22–27、USD/JPY 161–162。
@@ -117,7 +137,7 @@ toc: true
 - **落點**：30 年 5.32–5.42%（ZB 105.4–107.1）、ES 7,220–7,380、GC 3,740–3,880、VIX 18–22、USD/JPY 160–161。
 - **之後**：焦點轉到撥款到期、Oracle、下週 PPI、零售銷售，以及 12/18 日銀。
 
-### 路徑三：通膨降溫（約 36%）
+### 路徑三：通膨降溫（約 34%，12/6 原 36%）
 - **觸發**：核心 ≤ 0.1%。油價從 10/23 的 103 跌到 83，整體 CPI 共識已是 0.0～−0.1%；點陣圖暗示暫停會加強。
 - **走法**：週四 Fed 升息但點陣圖沒加碼 → 21:30 CPI 偏冷，ZB +0.5～1%、股市反彈、黃金走強，日圓跟著走強（USD/JPY −0.3%）→ 30 年增發在殖利率回落後需求正常。
 - **落點**：30 年 5.24–5.30%（ZB 107.5–108.5）、ES 7,350–7,480、GC 3,870–3,980、VIX 16–19、USD/JPY 159.2–160。
@@ -220,7 +240,7 @@ toc: true
 
 | 項目 | 預測 | 實際 | 結果 |
 |---|---|---|---|
-| 實現路徑 | 一 36%／二 27%／三 36% | 待回填 |  |
+| 實現路徑 | 12/6：一 36%／二 27%／三 36%；12/7 修正：一 39%／二 27%／三 34% | 待回填 |  |
 | 核心 CPI 月增 | 共識 0.2% | 待回填 |  |
 | Fed 點陣圖 2027 中位數 | 市場約 4.625% | 待回填 |  |
 | ZB 週收 | 1σ 104.77–107.73 | 待回填 |  |
@@ -238,7 +258,7 @@ toc: true
 - **價格**：個人交易系統的行情快照（美東 17:00 收盤，2026-09-29 起）；殖利率來自 FRED；事件反應來自系統 1 分 K（公布前一根到公布後 30 分鐘）。
 - **1σ**：近 20 個交易日日報酬的標準差 × √5；30 年殖利率用日變動（bp）計算。
 - **相關性**：日線用系統快照（美東 17:00 同一時點）的日報酬，皮爾森相關，9/30–12/4 共 48 天；週線用 FRED 的 [USD/JPY](https://fred.stlouisfed.org/series/DEXJPUS)（紐約中午匯率）與 [10 年殖利率](https://fred.stlouisfed.org/series/DGS10)，週一到週五最後一筆，2024 年起。傳導幅度是 USD/JPY 日報酬對 ZB 日報酬的迴歸係數。相關性會隨體制改變，日線樣本只有兩個月。
-- **路徑機率**：2026 年 11 次核心 CPI 偏差的基準率；點陣圖、標售只用來計分。
+- **路徑機率**：2026 年 11 次核心 CPI 偏差的基準率；12/7 修正改用常態近似，中心取[克里夫蘭聯準會即時預估](https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting)（0.21%），標準差由 2026 年命中率反推（約 0.14 個百分點）。點陣圖、標售只用來計分。週一亞洲盤報價取自 CNBC 延遲報價。
 - **外部來源**：[共同社／Reuters 日銀報導](https://finance.yahoo.com/economy/policy/articles/boj-told-japan-government-plans-091925529.html)、[CME FedWatch](https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html)、[Newsquawk 本週焦點](https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp)、[美日聯手干預（CNBC）](https://www.cnbc.com/2026/08/03/yen-intervention-us-japan-trump-bessent-katayama.html)、[干預風險（FXStreet）](https://www.fxstreet.com/news/16000-usd-jpy-is-back-in-the-intervention-danger-zone-202612031449)、[美國財政部標售時程](https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ42026.pdf)、[日本財務省公債標售日程](https://www.mof.go.jp/english/policy/jgbs/auction/calendar/2612e.htm)、[日本內閣府 GDP 公布日程](https://www.esri.cao.go.jp/en/sna/kouhyou/kouhyou_top.html)、[ISM 服務業報告](https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html)、[密大消費者調查](https://www.sca.isr.umich.edu/)。
 - **ISM 與密大**：實際值取自 ISM 與密大的公布稿（系統沒抓到這兩項的實際值），預期取自 ForexFactory，公布後 30 分鐘反應取自系統 1 分 K。
 - **限制**：事件反應的樣本只有 1～2 次。
