@@ -726,17 +726,6 @@ html {
 [data-bs-theme="dark"] #core-wrapper > *:nth-child(2) { animation-delay: 0.2s; }
 [data-bs-theme="dark"] #core-wrapper > *:nth-child(3) { animation-delay: 0.3s; }
 
-/* ========== 游標追隨效果（可選，輕量級）========== */
-
-[data-bs-theme="dark"] body {
-  cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"><circle cx="10" cy="10" r="8" fill="rgba(0,136,255,0.2)" stroke="%230088ff" stroke-width="1"/></svg>'), auto;
-}
-
-[data-bs-theme="dark"] a,
-[data-bs-theme="dark"] button {
-  cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"><circle cx="12" cy="12" r="10" fill="rgba(0,136,255,0.4)" stroke="%2300d4ff" stroke-width="2"/></svg>'), pointer;
-}
-
 /* ========== 動態陰影效果 ========== */
 
 @keyframes shadow-pulse {
