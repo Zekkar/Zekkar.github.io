@@ -9,11 +9,10 @@ title: 每週策略
 ## 累積成績
 
 <style>
-.wsx{--p1:#C4501F;--p2:#16875F;--p3:#2F74C8;--on-p:#fff;--wink:var(--text-color,#34343c);--wmut:var(--text-muted-color,#6c757d);
---wline:var(--main-border-color,rgba(128,128,128,.3));--wsurf:var(--card-bg,rgba(128,128,128,.05));--wbg:var(--main-bg,#fff);--wacc:#1F4FBF;
+.wsx{--p1:#F08A5D;--p2:#4FC897;--p3:#78AEF0;--on-p:#111418;--wink:var(--text-color,#e6edf3);--wmut:var(--text-muted-color,#98a5b3);
+--wline:var(--main-border-color,rgba(128,128,128,.3));--wsurf:var(--card-bg,rgba(128,128,128,.06));--wbg:var(--main-bg,#0a0e17);--wacc:#86A8FF;
 display:flex;flex-direction:column;gap:12px;margin:1rem 0 1.6rem;font-variant-numeric:tabular-nums}
-html[data-mode=dark] .wsx{--p1:#F08A5D;--p2:#4FC897;--p3:#78AEF0;--on-p:#111418;--wacc:#86A8FF}
-@media (prefers-color-scheme:dark){html:not([data-mode=light]) .wsx{--p1:#F08A5D;--p2:#4FC897;--p3:#78AEF0;--on-p:#111418;--wacc:#86A8FF}}
+html[data-mode=light] .wsx{--p1:#C4501F;--p2:#16875F;--p3:#2F74C8;--on-p:#fff;--wacc:#1F4FBF}
 .wsx svg{display:block;width:100%;height:auto;overflow:visible}
 .wsx svg text{font-family:inherit}
 .wsx .lab{fill:var(--wmut);font-size:10px}
@@ -57,13 +56,14 @@ html[data-mode=dark] .wsx{--p1:#F08A5D;--p2:#4FC897;--p3:#78AEF0;--on-p:#111418;
 .wsx .key i.kd2{border-radius:50%;background:var(--wink)}
 .wsx .key i.ke{width:2px;border-left:2px dotted var(--wmut);border-radius:0}
 .wsx .key i.kx{width:9px;height:9px;border:1.5px solid var(--wink);transform:rotate(45deg);border-radius:0}
-.wsx .g-row{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr) minmax(0,10em);gap:4px 14px;align-items:center;padding:8px 0;border-bottom:1px solid var(--wline)}
+.wsx .g-row{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"meta res" "svg svg";gap:4px 14px;align-items:start;padding:8px 0;border-bottom:1px solid var(--wline)}
+.wsx .g-meta{grid-area:meta}.wsx .g-svg{grid-area:svg}.wsx .g-res{grid-area:res;justify-content:flex-end}
 .wsx .g-row:last-child{border-bottom:0}
 .wsx .g-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 6px;font-size:.88rem;line-height:1.45}
 .wsx .g-time{flex-basis:100%;font-size:.75rem;color:var(--wmut)}
 .wsx .g-w{font-size:.75rem;color:var(--wmut)}
 .wsx .g-pre{flex-basis:100%;font-size:.78rem;color:var(--wmut)}
-.wsx .g-svg svg{max-width:460px}
+.wsx .g-svg svg{max-width:540px}
 .wsx .g-none{font-size:.8rem;color:var(--wmut)}
 .wsx .g-res{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:.85rem}
 .wsx .badge{display:inline-block;min-width:2.6em;text-align:center;font-weight:700;font-size:.85rem;padding:0 8px;border-radius:4px}
@@ -90,7 +90,7 @@ html[data-mode=dark] .wsx{--p1:#F08A5D;--p2:#4FC897;--p3:#78AEF0;--on-p:#111418;
 .wsx .tl-n{font-size:.75rem;line-height:1.45}
 .wsx details.rv{border:1px solid var(--wline);border-left:4px solid var(--wacc);border-radius:6px;margin:0}
 .wsx details.rv summary{cursor:pointer;padding:6px 12px;font-size:.9rem;font-weight:700}
-.wsx .cr-wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;padding:0 12px 12px}
+.wsx .cr-wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:8px;padding:0 12px 12px}
 .wsx .cr{display:flex;flex-direction:column;gap:2px;font-size:.82rem;line-height:1.5;padding:6px 10px;border:1px solid var(--wline);border-radius:4px;background:var(--wsurf)}
 .wsx .ck{font-size:.72rem;font-weight:700;letter-spacing:.06em;color:var(--wmut)}
 .wsx .rvs{display:flex;flex-direction:column;gap:6px}
@@ -113,7 +113,7 @@ html[data-mode=dark] .wsx{--p1:#F08A5D;--p2:#4FC897;--p3:#78AEF0;--on-p:#111418;
 .wsx .status{grid-template-columns:minmax(0,1fr) auto}.wsx .status .st-m{grid-column:1/-1;grid-row:2}
 .wsx .panels{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:86%;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;padding-bottom:6px}
 .wsx .pc{scroll-snap-align:start}
-.wsx .g-row{grid-template-columns:minmax(0,1fr)}
+.wsx .g-row{grid-template-columns:minmax(0,1fr);grid-template-areas:"meta" "res" "svg"}.wsx .g-res{justify-content:flex-start}
 .wsx .g-svg .lab,.wsx .g-svg .inbar{font-size:15px}
 .wsx .mini .t{display:none}.wsx .mini td,.wsx .mini th{white-space:normal;padding:4px 6px}
 .wsx .tl{grid-template-columns:repeat(3,minmax(0,1fr))}
