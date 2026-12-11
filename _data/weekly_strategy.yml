@@ -1,4 +1,4 @@
-# 每週策略記分資料：每週新增一筆，週末回填 result／*_close
+# 每週策略記分資料：由技能 weekly-strategy 從各週 spec.json 產生，不要手改
 - week: "2026-W50"
   period: "12/7–12/11"
   theme: "Fed 升息＋CPI 週"
@@ -9,3 +9,4 @@
   zb_close: ""
   jpy_range: "159.54–161.87"
   jpy_close: ""
+  adjustments: "落點分兩欄記（待驗證）、去槓桿型壓力日疊加區間（待驗證）、黃金另看壓力日（待驗證）、日圓換算加美元指數（待驗證）"
