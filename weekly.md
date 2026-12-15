@@ -101,6 +101,8 @@ html[data-mode=light] .wsx{--p1:#C4501F;--p2:#16875F;--p3:#2F74C8;--on-p:#fff;--
 .wsx .cr{display:flex;flex-direction:column;gap:2px;font-size:.82rem;line-height:1.5;padding:6px 10px;border:1px solid var(--wline);border-radius:4px;background:var(--wsurf)}
 .wsx .ck{font-size:.72rem;font-weight:700;letter-spacing:.06em;color:var(--wmut)}
 .wsx .rvs{display:flex;flex-direction:column;gap:6px}
+.wsx .sc td,.wsx .sc th{white-space:normal;min-width:5.5em}.wsx .sc td.mech{min-width:15em}
+.wsx .st-m .jd{font-size:.88rem;line-height:1.45}
 @keyframes wsx-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @keyframes wsx-slide{from{transform:translateY(var(--dy)) scaleY(var(--sy))}}
 @keyframes wsx-pop{from{opacity:0;transform:scale(.2)}}
