@@ -103,6 +103,7 @@ html[data-mode=light] .wsx{--p1:#C4501F;--p2:#16875F;--p3:#2F74C8;--on-p:#fff;--
 .wsx .rvs{display:flex;flex-direction:column;gap:6px}
 .wsx .sc td,.wsx .sc th{white-space:normal;min-width:5.5em}.wsx .sc td.mech{min-width:15em}
 .wsx .st-m .jd{font-size:.88rem;line-height:1.45}
+.wsx .st-t{max-width:22em}
 @keyframes wsx-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @keyframes wsx-slide{from{transform:translateY(var(--dy)) scaleY(var(--sy))}}
 @keyframes wsx-pop{from{opacity:0;transform:scale(.2)}}
@@ -119,7 +120,7 @@ html[data-mode=light] .wsx{--p1:#C4501F;--p2:#16875F;--p3:#2F74C8;--on-p:#fff;--
 .wsx .seg{animation:wsx-grow .45s ease-out both;animation-delay:calc(var(--i)*.2s + .2s)}
 @media (prefers-reduced-motion:reduce){.wsx .pl,.wsx .zn,.wsx .dot,.wsx .walk,.wsx .act,.wsx .seg{animation:none}.wsx .ring{display:none}}
 @media (max-width:720px){
-.wsx .status{grid-template-columns:minmax(0,1fr) auto}.wsx .status .st-m{grid-column:1/-1;grid-row:2}
+.wsx .status{grid-template-columns:auto minmax(0,1fr)}.wsx .status .st-m{grid-column:1/-1;grid-row:2}.wsx .st-t{max-width:none}
 .wsx .panels{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:86%;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;padding-bottom:6px}
 .wsx .pc{scroll-snap-align:start}
 .wsx .g-row{grid-template-columns:minmax(0,1fr);grid-template-areas:"meta" "res" "svg"}.wsx .g-res{justify-content:flex-start}

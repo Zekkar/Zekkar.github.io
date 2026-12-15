@@ -1,7 +1,7 @@
 ---
 title: "每週策略 2026-W51：日銀升息已定價，分岔在日圓與干預線"
 date: 2026-12-13 05:13:00 +0800
-last_modified_at: 2026-12-16 06:51:49 +0800
+last_modified_at: 2026-12-16 06:55:48 +0800
 categories: [每週策略]
 tags: [每週策略, 日銀, 日圓, 干預, 黃金, 美股, 美債]
 description: "12/14–12/18：上週標普跌 2.9%，過去同條件的下一週標普中位數 +1.1%、VIX 回落；日銀 12/18 升到 1.50% 定價 93%，三條路徑主要分開日圓與黃金。落點：ES 7,155～7,187（三路徑）、USD/JPY 路徑一 158.87／路徑二 163.39／路徑三 163.90（干預線）、黃金 3,785／3,759／3,729。"
@@ -107,6 +107,7 @@ html[data-mode=light] .wsx{--p1:#C4501F;--p2:#16875F;--p3:#2F74C8;--on-p:#fff;--
 .wsx .rvs{display:flex;flex-direction:column;gap:6px}
 .wsx .sc td,.wsx .sc th{white-space:normal;min-width:5.5em}.wsx .sc td.mech{min-width:15em}
 .wsx .st-m .jd{font-size:.88rem;line-height:1.45}
+.wsx .st-t{max-width:22em}
 @keyframes wsx-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @keyframes wsx-slide{from{transform:translateY(var(--dy)) scaleY(var(--sy))}}
 @keyframes wsx-pop{from{opacity:0;transform:scale(.2)}}
@@ -123,7 +124,7 @@ html[data-mode=light] .wsx{--p1:#C4501F;--p2:#16875F;--p3:#2F74C8;--on-p:#fff;--
 .wsx .seg{animation:wsx-grow .45s ease-out both;animation-delay:calc(var(--i)*.2s + .2s)}
 @media (prefers-reduced-motion:reduce){.wsx .pl,.wsx .zn,.wsx .dot,.wsx .walk,.wsx .act,.wsx .seg{animation:none}.wsx .ring{display:none}}
 @media (max-width:720px){
-.wsx .status{grid-template-columns:minmax(0,1fr) auto}.wsx .status .st-m{grid-column:1/-1;grid-row:2}
+.wsx .status{grid-template-columns:auto minmax(0,1fr)}.wsx .status .st-m{grid-column:1/-1;grid-row:2}.wsx .st-t{max-width:none}
 .wsx .panels{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:86%;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;padding-bottom:6px}
 .wsx .pc{scroll-snap-align:start}
 .wsx .g-row{grid-template-columns:minmax(0,1fr);grid-template-areas:"meta" "res" "svg"}.wsx .g-res{justify-content:flex-start}
