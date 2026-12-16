@@ -12,6 +12,7 @@ article .content { font-size: 1.08rem; line-height: 1.85; }
 article .content p, article .content li, article .content td, article .content th { color: #ecebe6; }
 article .content strong { color: #ffffff; }
 article .content table { font-size: 0.98rem; }
+article .content table th, article .content table td { white-space: normal; }
 article .content img { border-radius: 10px; }
 </style>
 
