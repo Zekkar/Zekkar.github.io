@@ -1,0 +1,523 @@
+---
+title: "每週策略 2026-W52：聖誕週延續反彈，分岔看 PCE 與長端利率"
+date: 2026-12-20 05:28:00 +0800
+last_modified_at: 2026-12-20 05:32:02 +0800
+categories: [每週策略]
+tags: [每週策略, 聖誕週, PCE, 美債, 美股, VIX]
+description: "12/21–12/24（四天、週四提早收）：上週標普期貨 4 天漲 5.8% 後，同狀態歷史窗口與聖誕週案例都偏續漲；三劇本 15／68／17，分岔看 12/23 核心 PCE 與 30 年殖利率。落點：ES 劇本二 7,384～7,495、劇本三 7,176～7,338；ZB 劇本一 104.93～106.34、劇本三 106.89～108.34。"
+toc: true
+---
+
+> 每週一篇的策略追蹤：週日寫預測，週間依公布的數據新增修正（附原因），週末回填結果。打開先看三張圖；路徑定義、記分卡、背景分析在最下方「細節」點開。歷週記分在[每週策略](/weekly/)。
+> 本文是個人研究紀錄，不構成投資建議。
+{: .prompt-info }
+
+<style>
+.wsx{--p1:#F08A5D;--p2:#4FC897;--p3:#78AEF0;--on-p:#111418;--wink:var(--text-color,#e6edf3);--wmut:var(--text-muted-color,#98a5b3);
+--wline:var(--main-border-color,rgba(128,128,128,.3));--wsurf:var(--card-bg,rgba(128,128,128,.06));--wbg:var(--main-bg,#0a0e17);--wacc:#86A8FF;
+display:flex;flex-direction:column;gap:12px;margin:1rem 0 1.6rem;font-variant-numeric:tabular-nums}
+html[data-mode=light] .wsx{--p1:#C4501F;--p2:#16875F;--p3:#2F74C8;--on-p:#fff;--wacc:#1F4FBF}
+.wsx svg{display:block;width:100%;height:auto;overflow:visible}
+.wsx svg text{font-family:inherit}
+.wsx .lab{fill:var(--wmut);font-size:10px}
+.wsx .z1{fill:var(--p1)}.wsx .z2{fill:var(--p2)}.wsx .z3{fill:var(--p3)}
+.wsx .z1t{fill:var(--p1)}.wsx .z2t{fill:var(--p2)}.wsx .z3t{fill:var(--p3)}
+.wsx .inbar{fill:var(--on-p);font-size:10.5px;font-weight:700}
+.wsx .grid{stroke:var(--wline);stroke-width:1}
+.wsx .wk{font-size:.8rem;color:var(--wmut)}
+.wsx .status{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px 20px;align-items:center;padding:10px 12px;border:1px solid var(--wline);border-radius:8px;background:var(--wsurf)}
+.wsx .status>div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.wsx .verdict{display:inline-block;align-self:flex-start;font-size:1.15rem;font-weight:700;padding:1px 12px;border-radius:4px;color:var(--on-p)}
+.wsx .verdict.v1{background:var(--p1)}.wsx .verdict.v2{background:var(--p2)}.wsx .verdict.v3{background:var(--p3)}.wsx .verdict.v0{background:var(--wmut)}
+.wsx .meter-svg{max-width:360px}
+.wsx .mk{fill:var(--wink)}
+.wsx .big{font-size:1.05rem;font-weight:700}
+.wsx .lines{margin:0;padding-left:1.1em;font-size:.95rem}
+.wsx .lt-w{overflow-x:auto;border:1px solid var(--wline);border-radius:8px;background:var(--wsurf)}
+.wsx .lt{width:100%;border-collapse:collapse;margin:0;font-size:.9rem;white-space:nowrap}
+.wsx .lt th,.wsx .lt td{padding:6px 10px;border-bottom:1px solid var(--wline);text-align:left;vertical-align:top}
+.wsx .lt thead th{font-weight:600}.wsx .lt tbody tr:last-child th,.wsx .lt tbody tr:last-child td{border-bottom:none}
+.wsx .lt .z1t{color:var(--p1)}.wsx .lt .z2t{color:var(--p2)}.wsx .lt .z3t{color:var(--p3)}
+.wsx .lt-p{color:var(--wmut);font-size:.82rem}.wsx .lt-r{color:var(--wmut);font-size:.78rem}
+.wsx .lt-n{margin:0;color:var(--wmut);font-size:.85rem}
+.wsx .panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.wsx .pc{display:flex;flex-direction:column;gap:2px;padding:8px 8px 6px;border:1px solid var(--wline);border-radius:8px;background:var(--wsurf);min-width:0}
+.wsx .pc-h{display:flex;justify-content:space-between;align-items:baseline;gap:6px}
+.wsx .pc-name{font-size:.85rem;font-weight:700}
+.wsx .pc-px{font-size:1.05rem;font-weight:700}
+.wsx .pc-chg{font-size:.78rem;color:var(--wmut)}
+.wsx .pc-cap{font-size:.8rem;display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0}
+.wsx .sw{width:10px;height:10px;border-radius:2px;display:inline-block;flex:none}
+.wsx .sw.z1{background:var(--p1)}.wsx .sw.z2{background:var(--p2)}.wsx .sw.z3{background:var(--p3)}.wsx .sw.out{border:1.5px solid var(--wmut)}
+.wsx .tint{opacity:.12}
+.wsx .zo{fill:none;stroke:var(--wmut);stroke-width:1;stroke-dasharray:2 2}
+.wsx .zn{opacity:.8;transform-box:fill-box;transform-origin:0 0}
+.wsx .zl{font-size:10.5px;font-weight:700}
+.wsx .prev{stroke:var(--wmut);stroke-width:1;stroke-dasharray:1 3}
+.wsx .ev{stroke:var(--wmut);stroke-width:1;stroke-dasharray:2 3}
+.wsx .pl{fill:none;stroke:var(--wink);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0}
+.wsx .dot{fill:var(--wacc);stroke:var(--wbg);stroke-width:1.5;transform-box:fill-box;transform-origin:center}
+.wsx .ring{fill:none;stroke:var(--wacc);stroke-width:1.5;opacity:0;transform-box:fill-box;transform-origin:center}
+.wsx .key{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.78rem;color:var(--wmut)}
+.wsx .key span{display:inline-flex;align-items:center;gap:6px}
+.wsx .key i{width:12px;height:12px;border-radius:2px;display:inline-block;flex:none}
+.wsx .key i.kz{background:linear-gradient(var(--p1) 0 33%,var(--p2) 33% 66%,var(--p3) 66%)}
+.wsx .key i.ko{border:1px dashed var(--wmut)}
+.wsx .key i.kd{border-radius:50%;background:var(--wacc)}
+.wsx .key i.kd2{border-radius:50%;background:var(--wink)}
+.wsx .key i.ke{width:2px;border-left:2px dotted var(--wmut);border-radius:0}
+.wsx .key i.kx{width:9px;height:9px;border:1.5px solid var(--wink);transform:rotate(45deg);border-radius:0}
+.wsx .g-row{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"meta res" "svg svg";gap:4px 14px;align-items:start;padding:8px 0;border-bottom:1px solid var(--wline)}
+.wsx .g-meta{grid-area:meta}.wsx .g-svg{grid-area:svg}.wsx .g-res{grid-area:res;justify-content:flex-end}
+.wsx .g-row:last-child{border-bottom:0}
+.wsx .g-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 6px;font-size:.88rem;line-height:1.45}
+.wsx .g-time{flex-basis:100%;font-size:.75rem;color:var(--wmut)}
+.wsx .g-w{font-size:.75rem;color:var(--wmut)}
+.wsx .g-pre{flex-basis:100%;font-size:.78rem;color:var(--wmut)}
+.wsx .g-svg svg{max-width:540px}
+.wsx .g-none{font-size:.8rem;color:var(--wmut)}
+.wsx .g-res{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:.85rem}
+.wsx .badge{display:inline-block;min-width:2.6em;text-align:center;font-weight:700;font-size:.85rem;padding:0 8px;border-radius:4px}
+.wsx .badge.s0{background:var(--wline);color:var(--wink)}
+.wsx .badge.s1{background:var(--p1);color:var(--on-p)}
+.wsx .badge.s3{background:var(--p3);color:var(--on-p)}
+.wsx .badge.sp{border:1px dashed var(--wmut);color:var(--wmut);font-weight:500;font-size:.78rem}
+.wsx .exp{fill:var(--wbg);stroke:var(--wink);stroke-width:1.5}
+.wsx .act{fill:var(--wink);stroke:var(--wbg);stroke-width:2;transform-box:fill-box;transform-origin:center}
+.wsx .mini{width:100%;font-size:.85rem;margin:0}
+.wsx .mini td,.wsx .mini th{white-space:nowrap;padding:4px 10px}
+.wsx .tl{display:grid;grid-template-columns:repeat(var(--n,6),minmax(0,1fr));gap:10px 8px}
+.wsx .tl-col{display:flex;flex-direction:column;gap:2px;min-width:0}
+.wsx .tl-d{font-size:.75rem;color:var(--wmut)}
+.wsx .tl-l{font-size:.82rem;font-weight:700;line-height:1.35;min-height:2.7em}
+.wsx .bar{height:120px;display:flex;flex-direction:column;border-radius:4px;overflow:hidden;background:var(--wsurf)}
+.wsx .seg{display:flex;align-items:center;justify-content:center;min-height:0;transform-origin:bottom}
+.wsx .seg span{font-size:.72rem;font-weight:700;color:var(--on-p);white-space:nowrap}
+.wsx .seg.z1{background:var(--p1)}.wsx .seg.z2{background:var(--p2)}.wsx .seg.z3{background:var(--p3)}
+.wsx .seg.out{background:repeating-linear-gradient(135deg,var(--wline) 0 5px,transparent 5px 10px)}
+.wsx .seg.out span,.wsx .seg.pend span{color:var(--wmut)}
+.wsx .seg.pend{border:1.5px dashed var(--wmut);border-radius:0 0 4px 4px}
+.wsx .tl-s{font-size:.75rem;color:var(--wmut)}
+.wsx .tl-n{font-size:.75rem;line-height:1.45}
+.wsx details.rv{border:1px solid var(--wline);border-left:4px solid var(--wacc);border-radius:6px;margin:0}
+.wsx details.rv summary{cursor:pointer;padding:6px 12px;font-size:.9rem;font-weight:700}
+.wsx .cr-wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:8px;padding:0 12px 12px}
+.wsx .cr{display:flex;flex-direction:column;gap:2px;font-size:.82rem;line-height:1.5;padding:6px 10px;border:1px solid var(--wline);border-radius:4px;background:var(--wsurf)}
+.wsx .ck{font-size:.72rem;font-weight:700;letter-spacing:.06em;color:var(--wmut)}
+.wsx .rvs{display:flex;flex-direction:column;gap:6px}
+.wsx .sc td,.wsx .sc th{white-space:normal;min-width:5.5em}.wsx .sc td.mech{min-width:15em}
+.wsx .tk-w{display:flex;flex-direction:column;gap:8px}
+.wsx .tk-hd,.wsx .tk-top,.wsx .tk-wt{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.wsx .tk{display:flex;flex-direction:column;gap:8px;padding:10px 14px;border:1px solid var(--wline);border-left:4px solid var(--lc);border-radius:8px;background:var(--wsurf)}
+.wsx .tk-d{font-weight:700}
+.wsx .tk-lean{margin-left:auto;font-weight:700;font-size:.9rem}
+.wsx .tk .z1t{color:var(--p1)}.wsx .tk .z2t{color:var(--p2)}.wsx .tk .z3t{color:var(--p3)}
+.wsx .tk-wt{align-items:center}
+.wsx .tk-bar{display:flex;flex:1 1 140px;max-width:260px;height:8px;border-radius:4px;overflow:hidden;background:var(--wline)}
+.wsx .tk-bar i{display:block;height:100%}.wsx .tk-bar .b1{background:var(--p1)}.wsx .tk-bar .b2{background:var(--p2)}.wsx .tk-bar .b3{background:var(--p3)}
+.wsx .tk-wl{font-size:.85rem}
+.wsx .tk-mv{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:6px}
+.wsx .tk-mv div{display:flex;flex-direction:column;padding:4px 8px;border-radius:4px;background:rgba(128,128,128,.12)}
+.wsx .tk-mv b{font-size:.95rem}
+.wsx .tk-n{margin:0;padding-left:1.2em;font-size:.9rem;line-height:1.65}.wsx .tk-n li{margin:2px 0}
+.wsx .st-m .jd{font-size:.88rem;line-height:1.45}
+.wsx .st-t{max-width:22em}
+@keyframes wsx-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes wsx-slide{from{transform:translateY(var(--dy)) scaleY(var(--sy))}}
+@keyframes wsx-pop{from{opacity:0;transform:scale(.2)}}
+@keyframes wsx-ring{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(3.4)}}
+@keyframes wsx-gslide{from{transform:translateX(var(--dx))}}
+@keyframes wsx-grow{from{transform:scaleY(0)}}
+
+.wsx .pl{animation:wsx-draw 1.6s cubic-bezier(.3,.7,.4,1) .15s both}
+.wsx .zn{animation:wsx-slide .9s ease-in-out 1.7s both}
+.wsx .dot{animation:wsx-pop .35s ease-out 1.6s both}
+.wsx .ring{animation:wsx-ring 1.4s ease-out 2s 3}
+.wsx .walk{animation:wsx-walk 2.4s steps(1,end) .3s both}
+.wsx .act{animation:wsx-gslide .9s ease-in-out .4s both}
+.wsx .seg{animation:wsx-grow .45s ease-out both;animation-delay:calc(var(--i)*.2s + .2s)}
+@media (prefers-reduced-motion:reduce){.wsx .pl,.wsx .zn,.wsx .dot,.wsx .walk,.wsx .act,.wsx .seg{animation:none}.wsx .ring{display:none}}
+@media (max-width:720px){
+.wsx .status{grid-template-columns:auto minmax(0,1fr)}.wsx .status .st-m{grid-column:1/-1;grid-row:2}.wsx .st-t{max-width:none}
+.wsx .panels{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:86%;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;padding-bottom:6px}
+.wsx .pc{scroll-snap-align:start}
+.wsx .g-row{grid-template-columns:minmax(0,1fr);grid-template-areas:"meta" "res" "svg"}.wsx .g-res{justify-content:flex-start}
+.wsx .g-svg .lab,.wsx .g-svg .inbar{font-size:15px}
+.wsx .mini .t{display:none}.wsx .mini td,.wsx .mini th{white-space:normal;padding:4px 6px}
+.wsx .tl{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+</style>
+
+## 報價與修正後的路徑
+
+<div class="wsx"><div class="status"><div class="st-v"><span class="wk">劇本判定</span><span class="verdict v0">待判定</span></div><div class="st-m"><span class="wk">判定規則（週收對 上週收）</span><span class="jd">週四 12/24 美東 17:00 對 12/18 美東 17:00：ES 漲（含持平）→ 二；ES 跌且 ZB 跌 → 一；ES 跌且 ZB 漲（含持平）→ 三</span></div><div class="st-t"><span class="wk">報價</span><span class="big">12/19 06:00（上週收）</span><span class="wk">下次更新 12/22 06:30（週一收盤）；12/22 23:00 信心指數、12/23 21:30 GDP＋PCE、12/25 02:00 美股提早收</span></div></div><ul class="lines"><li>主要驅動：上週 4 天反彈 5.8%、VIX 降到 17.4 之後的聖誕週；本週沒有央行決議，數據集中在 12/23 GDP＋PCE。</li><li>最可能劇本二（68%）：同狀態歷史窗口與聖誕週案例都偏續漲，ES 中心 7,439（+0.9%）、VIX 16.4、ZB −0.3%。</li><li>最大風險：核心 PCE ≥ 0.3% 推 30 年殖利率過 5.40%（劇本一 15%），或漲幅回吐、避險回流（劇本三 17%，ES 中心 7,257、VIX 19.3）。</li></ul><div class="lt-w"><table class="lt sc"><thead><tr><th>劇本</th><th>機制</th><th>判定（週收對 上週收）</th><th>機率 起點→最新</th><th>每天看</th></tr></thead><tbody><tr><th class="z1t">① 利率上行壓股</th><td class="mech">核心 PCE 偏熱＋20 年標售疲弱 → 1 月升息定價（約 84%）再往上、30 年殖利率突破 5.40% → 估值壓縮，股債同跌</td><td>ES 跌、ZB 也跌</td><td>15% → <b>15%</b></td><td class="mech">30 年殖利率 5.40%／5.50%、ZB；20 年標售（12/23 02:00）；核心 PCE（12/23 21:30）</td></tr><tr><th class="z2t">② 聖誕行情延續</th><td class="mech">上週 VIX 由 25 降到 17、AI 疑慮反轉＋季度結算後部位歸零 → 假期前避險了結、波動賣方回場 → 股市小漲、VIX 續降</td><td>ES 收在上週收之上（含持平）</td><td>68% → <b>68%</b></td><td class="mech">VIX 守在 17.4 以下、NQ 不落後 ES、HY 利差續收窄、信心指數（12/22 23:00）</td></tr><tr><th class="z3t">③ 反彈回吐、避險回流</th><td class="mech">上週 4 天漲 5.8%（3 天各漲逾 1%）太快＋AI 融資疑慮再起或數據轉弱 → 漲幅回吐、資金回到公債 → 股跌債漲</td><td>ES 跌、ZB 漲</td><td>17% → <b>17%</b></td><td class="mech">ES 跌破 12/17 收 7,253、NQ 落後、ZB 回到 107 以上、VIX 回到 20 以上、黃金與美債一起漲</td></tr></tbody></table></div><p class="lt-n">分岔檢查（中心差 ≥ 0.5 個 4 日 1σ 才算分得開，每對至少 2 項）：一對二 3 項（ES、NQ、USD/JPY）、一對三 2 項（ZB、USD/JPY）、二對三 5 項（ES、NQ、ZB、USD/JPY、VIX）——通過</p><div class="lt-w"><table class="lt"><thead><tr><th>週收落點預期</th><th class="z1t">① 利率上行壓股 15%</th><th class="z2t">② 聖誕行情延續 68%</th><th class="z3t">③ 反彈回吐、避險回流 17%</th></tr></thead><tbody><tr><th>ES 標普期貨<br><span class="lt-r">上週收 7,370</span></th><td><b>7,320</b> <span class="lt-p">-0.7%</span><br><span class="lt-r">7,259–7,380</span></td><td><b>7,439</b> <span class="lt-p">+0.9%</span><br><span class="lt-r">7,384–7,495</span></td><td><b>7,257</b> <span class="lt-p">-1.5%</span><br><span class="lt-r">7,176–7,338</span></td></tr><tr><th>NQ 那指期貨<br><span class="lt-r">上週收 28,112</span></th><td><b>27,796</b> <span class="lt-p">-1.1%</span><br><span class="lt-r">27,433–28,159</span></td><td><b>28,444</b> <span class="lt-p">+1.2%</span><br><span class="lt-r">28,113–28,775</span></td><td><b>27,778</b> <span class="lt-p">-1.2%</span><br><span class="lt-r">27,324–28,232</span></td></tr><tr><th>ZB 30 年美債<br><span class="lt-r">上週收 106.47</span></th><td><b>105.64</b> <span class="lt-p">-0.8%</span><br><span class="lt-r">104.93–106.34</span></td><td><b>106.11</b> <span class="lt-p">-0.3%</span><br><span class="lt-r">105.04–107.19</span></td><td><b>107.62</b> <span class="lt-p">+1.1%</span><br><span class="lt-r">106.89–108.34</span></td></tr><tr><th>GC 黃金<br><span class="lt-r">上週收 3,675</span></th><td><b>3,689</b> <span class="lt-p">+0.4%</span><br><span class="lt-r">3,603–3,775</span></td><td><b>3,687</b> <span class="lt-p">+0.3%</span><br><span class="lt-r">3,615–3,759</span></td><td><b>3,703</b> <span class="lt-p">+0.8%</span><br><span class="lt-r">3,641–3,765</span></td></tr><tr><th>USD/JPY<br><span class="lt-r">上週收 161.78</span></th><td><b>162.45</b> <span class="lt-p">+0.4%</span><br><span class="lt-r">160.84–164.06</span></td><td><b>161.90</b> <span class="lt-p">+0.1%</span><br><span class="lt-r">159.81–163.98</span></td><td><b>160.52</b> <span class="lt-p">-0.8%</span><br><span class="lt-r">158.60–162.43</span></td></tr><tr><th>VIX<br><span class="lt-r">上週收 17.39</span></th><td><b>17.34</b> <span class="lt-p">-0.3%</span><br><span class="lt-r">15.76–18.91</span></td><td><b>16.36</b> <span class="lt-p">-5.9%</span><br><span class="lt-r">15.07–17.64</span></td><td><b>19.33</b> <span class="lt-p">+11.2%</span><br><span class="lt-r">17.40–21.26</span></td></tr></tbody></table></div><p class="lt-n">12/20 初版：中心＝同狀態的歷史 4 日窗口（2005 起、VIX 14～22、前 5 日標普漲 ≥2／2.5／3%、股債 60 日相關為負，去重疊 n=131／98／64）裡該劇本的中位數再取中位數；VIX 劇本二另加聖誕週疊加 −3.0 個百分點（聖誕週起點 VIX&lt;18 的劇本二 n=8 中位數 −5.9%）。範圍＝中心 ± 該劇本窗口的標準差（約 68%）。PCE 等數據不另疊加（系統公布後 30 分反應 n=5 都在 ±0.3% 內）。依據見細節「落點與案例」。</p><div class="panels"><div class="pc"><div class="pc-h"><span class="pc-name">ES 標普期貨</span><span><span class="pc-px">7,370</span> <span class="pc-chg">0%</span></span></div><svg viewBox="0 0 290 160" role="img" aria-label="ES 標普期貨本週走勢與三條路徑的週收區間"><line class="grid" x1="49.2" y1="18.0" x2="49.2" y2="140.0"/><line class="grid" x1="92.4" y1="18.0" x2="92.4" y2="140.0"/><line class="grid" x1="135.6" y1="18.0" x2="135.6" y2="140.0"/><line class="grid" x1="178.8" y1="18.0" x2="178.8" y2="140.0"/><text class="lab" x="27.6" y="154" text-anchor="middle">週一</text><text class="lab" x="70.8" y="154" text-anchor="middle">週二</text><text class="lab" x="114.0" y="154" text-anchor="middle">週三</text><text class="lab" x="157.2" y="154" text-anchor="middle">週四</text><text class="lab" x="200.4" y="154" text-anchor="middle">週五</text><rect class="z1 tint" x="6.0" y="63.6" width="216.0" height="41.9"/><rect class="z2 tint" x="6.0" y="23.5" width="216.0" height="38.7"/><rect class="z3 tint" x="6.0" y="78.0" width="216.0" height="56.4"/><line class="prev" x1="6.0" y1="66.9" x2="222.0" y2="66.9"/><text class="lab" x="8.0" y="63.9">上週收</text><line class="ev" x1="79.8" y1="14.0" x2="79.8" y2="140.0"/><text class="lab" x="77.8" y="11.0" text-anchor="end">信心</text><line class="ev" x1="120.3" y1="14.0" x2="120.3" y2="140.0"/><text class="lab" x="122.3" y="11.0" text-anchor="start">PCE</text><line class="ev" x1="171.6" y1="14.0" x2="171.6" y2="140.0"/><text class="lab" x="173.6" y="11.0" text-anchor="start">提早收</text><path class="pl" pathLength="1" d="M6.0,66.9"/><rect class="zo" x="226.0" y="63.6" width="5.3" height="41.9"/><rect class="zo" x="231.3" y="23.5" width="5.3" height="38.7"/><rect class="zo" x="236.7" y="78.0" width="5.3" height="56.4"/><rect class="z1 zn" x="226.0" y="63.6" width="5.3" height="41.9" style="--dy:0.0px;--sy:1.000"/><rect class="z2 zn" x="231.3" y="23.5" width="5.3" height="38.7" style="--dy:0.0px;--sy:1.000"/><rect class="z3 zn" x="236.7" y="78.0" width="5.3" height="56.4" style="--dy:0.0px;--sy:1.000"/><text class="zl z2t" x="246" y="46.4">②<tspan> 50%</tspan></text><text class="zl z1t" x="246" y="88.1">①<tspan> 27%</tspan></text><text class="zl z3t" x="246" y="109.7">③<tspan> 23%</tspan></text><circle class="ring" cx="6.0" cy="66.9" r="3.5"/><circle class="dot" cx="6.0" cy="66.9" r="3.5"/></svg><p class="pc-cap"><i class="sw z2"></i>週收最可能：<b>路徑二</b> 50%</p></div><div class="pc"><div class="pc-h"><span class="pc-name">NQ 那指期貨</span><span><span class="pc-px">28,112</span> <span class="pc-chg">0%</span></span></div><svg viewBox="0 0 290 160" role="img" aria-label="NQ 那指期貨本週走勢與三條路徑的週收區間"><line class="grid" x1="49.2" y1="18.0" x2="49.2" y2="140.0"/><line class="grid" x1="92.4" y1="18.0" x2="92.4" y2="140.0"/><line class="grid" x1="135.6" y1="18.0" x2="135.6" y2="140.0"/><line class="grid" x1="178.8" y1="18.0" x2="178.8" y2="140.0"/><text class="lab" x="27.6" y="154" text-anchor="middle">週一</text><text class="lab" x="70.8" y="154" text-anchor="middle">週二</text><text class="lab" x="114.0" y="154" text-anchor="middle">週三</text><text class="lab" x="157.2" y="154" text-anchor="middle">週四</text><text class="lab" x="200.4" y="154" text-anchor="middle">週五</text><rect class="z1 tint" x="6.0" y="70.6" width="216.0" height="55.5"/><rect class="z2 tint" x="6.0" y="23.5" width="216.0" height="50.6"/><rect class="z3 tint" x="6.0" y="65.0" width="216.0" height="69.4"/><line class="prev" x1="6.0" y1="74.3" x2="222.0" y2="74.3"/><text class="lab" x="8.0" y="71.3">上週收</text><line class="ev" x1="79.8" y1="14.0" x2="79.8" y2="140.0"/><text class="lab" x="77.8" y="11.0" text-anchor="end">信心</text><line class="ev" x1="120.3" y1="14.0" x2="120.3" y2="140.0"/><text class="lab" x="122.3" y="11.0" text-anchor="start">PCE</text><line class="ev" x1="171.6" y1="14.0" x2="171.6" y2="140.0"/><text class="lab" x="173.6" y="11.0" text-anchor="start">提早收</text><path class="pl" pathLength="1" d="M6.0,74.3"/><rect class="zo" x="226.0" y="70.6" width="5.3" height="55.5"/><rect class="zo" x="231.3" y="23.5" width="5.3" height="50.6"/><rect class="zo" x="236.7" y="65.0" width="5.3" height="69.4"/><rect class="z1 zn" x="226.0" y="70.6" width="5.3" height="55.5" style="--dy:0.0px;--sy:1.000"/><rect class="z2 zn" x="231.3" y="23.5" width="5.3" height="50.6" style="--dy:0.0px;--sy:1.000"/><rect class="z3 zn" x="236.7" y="65.0" width="5.3" height="69.4" style="--dy:0.0px;--sy:1.000"/><text class="zl z2t" x="246" y="52.3">②<tspan> 53%</tspan></text><text class="zl z1t" x="246" y="101.9">①<tspan> 33%</tspan></text><text class="zl z3t" x="246" y="113.9">③<tspan> 41%</tspan></text><circle class="ring" cx="6.0" cy="74.3" r="3.5"/><circle class="dot" cx="6.0" cy="74.3" r="3.5"/></svg><p class="pc-cap"><i class="sw z2"></i>週收最可能：<b>路徑二</b> 53%</p></div><div class="pc"><div class="pc-h"><span class="pc-name">ZB 30 年美債</span><span><span class="pc-px">106.47</span> <span class="pc-chg">0%</span></span></div><svg viewBox="0 0 290 160" role="img" aria-label="ZB 30 年美債本週走勢與三條路徑的週收區間"><line class="grid" x1="49.2" y1="18.0" x2="49.2" y2="140.0"/><line class="grid" x1="92.4" y1="18.0" x2="92.4" y2="140.0"/><line class="grid" x1="135.6" y1="18.0" x2="135.6" y2="140.0"/><line class="grid" x1="178.8" y1="18.0" x2="178.8" y2="140.0"/><text class="lab" x="27.6" y="154" text-anchor="middle">週一</text><text class="lab" x="70.8" y="154" text-anchor="middle">週二</text><text class="lab" x="114.0" y="154" text-anchor="middle">週三</text><text class="lab" x="157.2" y="154" text-anchor="middle">週四</text><text class="lab" x="200.4" y="154" text-anchor="middle">週五</text><rect class="z1 tint" x="6.0" y="88.7" width="216.0" height="45.7"/><rect class="z2 tint" x="6.0" y="61.0" width="216.0" height="70.1"/><rect class="z3 tint" x="6.0" y="23.5" width="216.0" height="47.1"/><line class="prev" x1="6.0" y1="84.5" x2="222.0" y2="84.5"/><text class="lab" x="8.0" y="81.5">上週收</text><line class="ev" x1="79.8" y1="14.0" x2="79.8" y2="140.0"/><text class="lab" x="77.8" y="11.0" text-anchor="end">信心</text><line class="ev" x1="120.3" y1="14.0" x2="120.3" y2="140.0"/><text class="lab" x="122.3" y="11.0" text-anchor="start">PCE</text><line class="ev" x1="171.6" y1="14.0" x2="171.6" y2="140.0"/><text class="lab" x="173.6" y="11.0" text-anchor="start">提早收</text><path class="pl" pathLength="1" d="M6.0,84.5"/><rect class="zo" x="226.0" y="88.7" width="5.3" height="45.7"/><rect class="zo" x="231.3" y="61.0" width="5.3" height="70.1"/><rect class="zo" x="236.7" y="23.5" width="5.3" height="47.1"/><rect class="z1 zn" x="226.0" y="88.7" width="5.3" height="45.7" style="--dy:0.0px;--sy:1.000"/><rect class="z2 zn" x="231.3" y="61.0" width="5.3" height="70.1" style="--dy:0.0px;--sy:1.000"/><rect class="z3 zn" x="236.7" y="23.5" width="5.3" height="47.1" style="--dy:0.0px;--sy:1.000"/><text class="zl z3t" x="246" y="50.6">③<tspan> 27%</tspan></text><text class="zl z2t" x="246" y="99.5">②<tspan> 63%</tspan></text><text class="zl z1t" x="246" y="115.1">①<tspan> 41%</tspan></text><circle class="ring" cx="6.0" cy="84.5" r="3.5"/><circle class="dot" cx="6.0" cy="84.5" r="3.5"/></svg><p class="pc-cap"><i class="sw z2"></i>週收最可能：<b>路徑二</b> 63%</p></div><div class="pc"><div class="pc-h"><span class="pc-name">GC 黃金</span><span><span class="pc-px">3,675</span> <span class="pc-chg">0%</span></span></div><svg viewBox="0 0 290 160" role="img" aria-label="GC 黃金本週走勢與三條路徑的週收區間"><line class="grid" x1="49.2" y1="18.0" x2="49.2" y2="140.0"/><line class="grid" x1="92.4" y1="18.0" x2="92.4" y2="140.0"/><line class="grid" x1="135.6" y1="18.0" x2="135.6" y2="140.0"/><line class="grid" x1="178.8" y1="18.0" x2="178.8" y2="140.0"/><text class="lab" x="27.6" y="154" text-anchor="middle">週一</text><text class="lab" x="70.8" y="154" text-anchor="middle">週二</text><text class="lab" x="114.0" y="154" text-anchor="middle">週三</text><text class="lab" x="157.2" y="154" text-anchor="middle">週四</text><text class="lab" x="200.4" y="154" text-anchor="middle">週五</text><rect class="z1 tint" x="6.0" y="23.5" width="216.0" height="110.9"/><rect class="z2 tint" x="6.0" y="34.0" width="216.0" height="92.2"/><rect class="z3 tint" x="6.0" y="30.1" width="216.0" height="79.4"/><line class="prev" x1="6.0" y1="88.1" x2="222.0" y2="88.1"/><text class="lab" x="8.0" y="85.1">上週收</text><line class="ev" x1="79.8" y1="14.0" x2="79.8" y2="140.0"/><text class="lab" x="77.8" y="11.0" text-anchor="end">信心</text><line class="ev" x1="120.3" y1="14.0" x2="120.3" y2="140.0"/><text class="lab" x="122.3" y="11.0" text-anchor="start">PCE</text><line class="ev" x1="171.6" y1="14.0" x2="171.6" y2="140.0"/><text class="lab" x="173.6" y="11.0" text-anchor="start">提早收</text><path class="pl" pathLength="1" d="M6.0,88.1"/><rect class="zo" x="226.0" y="23.5" width="5.3" height="110.9"/><rect class="zo" x="231.3" y="34.0" width="5.3" height="92.2"/><rect class="zo" x="236.7" y="30.1" width="5.3" height="79.4"/><rect class="z1 zn" x="226.0" y="23.5" width="5.3" height="110.9" style="--dy:0.0px;--sy:1.000"/><rect class="z2 zn" x="231.3" y="34.0" width="5.3" height="92.2" style="--dy:0.0px;--sy:1.000"/><rect class="z3 zn" x="236.7" y="30.1" width="5.3" height="79.4" style="--dy:0.0px;--sy:1.000"/><text class="zl z3t" x="246" y="73.3">③<tspan> 60%</tspan></text><text class="zl z1t" x="246" y="85.3">①<tspan> 77%</tspan></text><text class="zl z2t" x="246" y="97.3">②<tspan> 68%</tspan></text><circle class="ring" cx="6.0" cy="88.1" r="3.5"/><circle class="dot" cx="6.0" cy="88.1" r="3.5"/></svg><p class="pc-cap"><i class="sw z1"></i>週收最可能：<b>路徑一</b> 77%</p></div><div class="pc"><div class="pc-h"><span class="pc-name">USD/JPY</span><span><span class="pc-px">161.78</span> <span class="pc-chg">0%</span></span></div><svg viewBox="0 0 290 160" role="img" aria-label="USD/JPY本週走勢與三條路徑的週收區間"><line class="grid" x1="49.2" y1="18.0" x2="49.2" y2="140.0"/><line class="grid" x1="92.4" y1="18.0" x2="92.4" y2="140.0"/><line class="grid" x1="135.6" y1="18.0" x2="135.6" y2="140.0"/><line class="grid" x1="178.8" y1="18.0" x2="178.8" y2="140.0"/><text class="lab" x="27.6" y="154" text-anchor="middle">週一</text><text class="lab" x="70.8" y="154" text-anchor="middle">週二</text><text class="lab" x="114.0" y="154" text-anchor="middle">週三</text><text class="lab" x="157.2" y="154" text-anchor="middle">週四</text><text class="lab" x="200.4" y="154" text-anchor="middle">週五</text><rect class="z1 tint" x="6.0" y="23.5" width="216.0" height="65.4"/><rect class="z2 tint" x="6.0" y="25.2" width="216.0" height="84.6"/><rect class="z3 tint" x="6.0" y="56.6" width="216.0" height="77.8"/><line class="prev" x1="6.0" y1="69.9" x2="222.0" y2="69.9"/><text class="lab" x="8.0" y="66.9">上週收</text><line class="ev" x1="79.8" y1="14.0" x2="79.8" y2="140.0"/><text class="lab" x="77.8" y="11.0" text-anchor="end">信心</text><line class="ev" x1="120.3" y1="14.0" x2="120.3" y2="140.0"/><text class="lab" x="122.3" y="11.0" text-anchor="start">PCE</text><line class="ev" x1="171.6" y1="14.0" x2="171.6" y2="140.0"/><text class="lab" x="173.6" y="11.0" text-anchor="start">提早收</text><path class="pl" pathLength="1" d="M6.0,69.9"/><rect class="zo" x="226.0" y="23.5" width="5.3" height="65.4"/><rect class="zo" x="231.3" y="25.2" width="5.3" height="84.6"/><rect class="zo" x="236.7" y="56.6" width="5.3" height="77.8"/><rect class="z1 zn" x="226.0" y="23.5" width="5.3" height="65.4" style="--dy:0.0px;--sy:1.000"/><rect class="z2 zn" x="231.3" y="25.2" width="5.3" height="84.6" style="--dy:0.0px;--sy:1.000"/><rect class="z3 zn" x="236.7" y="56.6" width="5.3" height="77.8" style="--dy:0.0px;--sy:1.000"/><text class="zl z1t" x="246" y="59.7">①<tspan> 54%</tspan></text><text class="zl z2t" x="246" y="71.7">②<tspan> 68%</tspan></text><text class="zl z3t" x="246" y="99.0">③<tspan> 56%</tspan></text><circle class="ring" cx="6.0" cy="69.9" r="3.5"/><circle class="dot" cx="6.0" cy="69.9" r="3.5"/></svg><p class="pc-cap"><i class="sw out"></i>三條帶重疊，分不出路徑（各 54～68%）</p></div><div class="pc"><div class="pc-h"><span class="pc-name">VIX</span><span><span class="pc-px">17.39</span> <span class="pc-chg">0%</span></span></div><svg viewBox="0 0 290 160" role="img" aria-label="VIX本週走勢與三條路徑的週收區間"><line class="grid" x1="49.2" y1="18.0" x2="49.2" y2="140.0"/><line class="grid" x1="92.4" y1="18.0" x2="92.4" y2="140.0"/><line class="grid" x1="135.6" y1="18.0" x2="135.6" y2="140.0"/><line class="grid" x1="178.8" y1="18.0" x2="178.8" y2="140.0"/><text class="lab" x="27.6" y="154" text-anchor="middle">週一</text><text class="lab" x="70.8" y="154" text-anchor="middle">週二</text><text class="lab" x="114.0" y="154" text-anchor="middle">週三</text><text class="lab" x="157.2" y="154" text-anchor="middle">週四</text><text class="lab" x="200.4" y="154" text-anchor="middle">週五</text><rect class="z1 tint" x="6.0" y="65.6" width="216.0" height="56.6"/><rect class="z2 tint" x="6.0" y="88.4" width="216.0" height="46.1"/><rect class="z3 tint" x="6.0" y="23.5" width="216.0" height="69.2"/><line class="prev" x1="6.0" y1="92.9" x2="222.0" y2="92.9"/><text class="lab" x="8.0" y="89.9">上週收</text><line class="ev" x1="79.8" y1="14.0" x2="79.8" y2="140.0"/><text class="lab" x="77.8" y="11.0" text-anchor="end">信心</text><line class="ev" x1="120.3" y1="14.0" x2="120.3" y2="140.0"/><text class="lab" x="122.3" y="11.0" text-anchor="start">PCE</text><line class="ev" x1="171.6" y1="14.0" x2="171.6" y2="140.0"/><text class="lab" x="173.6" y="11.0" text-anchor="start">提早收</text><path class="pl" pathLength="1" d="M6.0,92.9"/><rect class="zo" x="226.0" y="65.6" width="5.3" height="56.6"/><rect class="zo" x="231.3" y="88.4" width="5.3" height="46.1"/><rect class="zo" x="236.7" y="23.5" width="5.3" height="69.2"/><rect class="z1 zn" x="226.0" y="65.6" width="5.3" height="56.6" style="--dy:0.0px;--sy:1.000"/><rect class="z2 zn" x="231.3" y="88.4" width="5.3" height="46.1" style="--dy:0.0px;--sy:1.000"/><rect class="z3 zn" x="236.7" y="23.5" width="5.3" height="69.2" style="--dy:0.0px;--sy:1.000"/><text class="zl z3t" x="246" y="61.6">③<tspan> 33%</tspan></text><text class="zl z1t" x="246" y="97.4">①<tspan> 61%</tspan></text><text class="zl z2t" x="246" y="114.9">②<tspan> 57%</tspan></text><circle class="ring" cx="6.0" cy="92.9" r="3.5"/><circle class="dot" cx="6.0" cy="92.9" r="3.5"/></svg><p class="pc-cap"><i class="sw z1"></i>週收最可能：<b>路徑一</b> 61%</p></div></div><div class="key"><span><i class="kz"></i>最新路徑帶（12/20 初版（起點上週收））</span><span><i class="ko"></i>初版（12/20 初版）</span><span><i class="kd"></i>最新報價</span><span><i class="ke"></i>本週大事件</span><span>右欄 ①②③＝路徑一、二、三各自的週收落點帶（可重疊時並排）；數字是週收落進該帶的機率（12/19 06:00）</span></div></div>
+
+## 本週事件：預期與實際
+
+<div class="wsx"><div><div class="g-row"><div class="g-meta"><span class="g-time">12/23（三）21:30</span><b>11 月核心 PCE 月增</b> <span class="g-w">±1</span><span class="g-pre">前值 0.3%｜年增 3.3%（前 3.3%）｜系統公布後 30 分反應 n=5：ES −0.26～+0.14%、ZB −0.28～+0.23%</span></div><div class="g-svg"><svg viewBox="0 0 400 64" role="img" aria-label="11 月核心 PCE 月增：預期與實際"><rect class="z3" x="11.0" y="22" width="140.5" height="20" rx="3"/><text class="inbar" x="81.2" y="36.5" text-anchor="middle">−1</text><text class="lab" x="81.2" y="58" text-anchor="middle">≤ 0.1% 偏冷</text><rect class="z2" x="153.5" y="22" width="93.0" height="20" rx="3"/><text class="inbar" x="200.0" y="36.5" text-anchor="middle">0</text><text class="lab" x="200.0" y="58" text-anchor="middle">0.2%</text><rect class="z1" x="248.5" y="22" width="140.5" height="20" rx="3"/><text class="inbar" x="318.8" y="36.5" text-anchor="middle">+1</text><text class="lab" x="318.8" y="58" text-anchor="middle">≥ 0.3% 偏熱</text><path class="exp" d="M200.0,6 l5,5 l-5,5 l-5,-5 Z"/><text class="lab" x="208.0" y="15" text-anchor="start">共識 0.2%</text></svg></div><div class="g-res"><span class="badge sp">待公布</span></div></div></div><div class="key"><span><i class="kx"></i>預期（共識／市場定價／基準）</span><span><i class="kd2"></i>實際</span><span>色條＝核心 PCE 落在哪格：+1 支持劇本一（偏熱）、−1 支持劇本三（偏冷）；不加總，判定看 ① 的劇本表</span></div><div style="overflow-x:auto"><table class="mini"><thead><tr><th class="t">時間</th><th>不計分的數據</th><th>預期</th><th>前值</th><th>實際</th></tr></thead><tbody><tr><td class="t">12/21 09:00</td><td>中國 LPR 1 年／5 年</td><td>3.0%／3.5%</td><td>3.0%／3.5%</td><td>—</td></tr><tr><td class="t">12/21 21:30</td><td>芝加哥 Fed 全國活動指數</td><td>待補</td><td>待補</td><td>—</td></tr><tr><td class="t">12/22 23:00</td><td>諮商會消費者信心</td><td>102.0</td><td>103.3</td><td>—</td></tr><tr><td class="t">12/22 23:00</td><td>里奇蒙 Fed 製造業</td><td>待補</td><td>待補</td><td>—</td></tr><tr><td class="t">12/23 02:00</td><td>20 年期公債增額標售 130 億</td><td>待補</td><td>—</td><td>—</td></tr><tr><td class="t">12/23 21:30</td><td>GDP Q3 第三次估計（年化）</td><td>4.3%</td><td>4.3%</td><td>—</td></tr><tr><td class="t">12/23 21:30</td><td>11 月 PCE 月增／年增</td><td>0.0%／3.7%</td><td>0.3%／3.8%</td><td>—</td></tr><tr><td class="t">12/23 21:30</td><td>11 月個人所得／支出</td><td>+0.3%／+0.3%</td><td>待補</td><td>—</td></tr><tr><td class="t">12/23 21:30</td><td>11 月耐久財訂單</td><td>−0.5%</td><td>+0.2%</td><td>—</td></tr><tr><td class="t">12/23 23:00</td><td>11 月新屋銷售</td><td>64.9 萬</td><td>70.1 萬</td><td>—</td></tr><tr><td class="t">12/23</td><td>日銀 10 月會議紀要</td><td>—</td><td>—</td><td>—</td></tr><tr><td class="t">12/24 21:30</td><td>初領失業金</td><td>待補</td><td>18.1 萬</td><td>—</td></tr><tr><td class="t">12/25 02:00</td><td>美股 13:00（美東）提早收；12/25 休市</td><td>—</td><td>—</td><td>—</td></tr><tr><td class="t">12/25 07:30</td><td>東京 12 月核心 CPI（週收後）</td><td>3.2%</td><td>2.9%</td><td>—</td></tr></tbody></table></div></div>
+
+## 修正時間線
+
+<div class="wsx"><div class="tl" style="--n:1"><div class="tl-col"><span class="tl-d">12/20</span><span class="tl-l">初版</span><div class="bar"><div class="seg z1" style="height:15%;--i:0"><span>路徑一 15%</span></div><div class="seg z2" style="height:68%;--i:0"><span>路徑二 68%</span></div><div class="seg z3" style="height:17%;--i:0"><span>路徑三 17%</span></div></div><span class="tl-s">計分 <b>—</b></span><span class="tl-n">一 15%／二 68%／三 17%：同狀態基準率兩組各半＋聖誕週季節性</span></div></div><div class="rvs"><details class="rv" open><summary>12/20　初版：15／68／17</summary><div class="cr-wrap"><div class="cr"><span class="ck">觸發</span><span>W51 週收：ES 7,370（4 天 +5.8%、對 12/11 +3.1%）、VIX 17.39；本週 4 個交易日、週四提早收、沒有央行決議</span></div><div class="cr"><span class="ck">改了什麼</span><span>定三劇本、判定規則（ES、ZB 對 12/18 收）、機率與落點</span></div><div class="cr"><span class="ck">原因</span><span>同狀態 4 日窗口一 16%／二 62%／三 21%（n=131／98／64），前 2 日像劇本二的第二組 16／61／23，兩組各半；聖誕週案例 3／15／3（n=21）取一半差距 −1／+6／−5</span></div><div class="cr"><span class="ck">套用後</span><span>ES 二 7,384–7,495、三 7,176–7,338；ZB 一 104.93–106.34、三 106.89–108.34；VIX 二 15.07–17.64、三 17.40–21.26</span></div><div class="cr"><span class="ck">驗證</span><span>每天收盤跑劇本對照；12/23 核心 PCE 落在哪格；週四 12/24 美東 17:00 機械判定</span></div></div></details></div></div>
+
+## 細節
+
+<details markdown="block">
+<summary>三個劇本：因果鏈、判定規則、機率算式、尾部</summary>
+
+### 三個劇本
+
+本週是聖誕週：4 個交易日（12/21～12/24），週四美股 13:00（美東）提早收、週五休市，沒有央行決議。上週（W51）劇本二「超跌反彈」成立，標普期貨 4 天漲 5.8%、VIX 從 25.4 降到 17.4。這週的問題是：反彈延續，還是回吐。編號照利率方向（一＝利率往上最多、三＝利率往下最多）。
+
+| 劇本 | 因果鏈 | 判定 | 每天看 |
+|---|---|---|---|
+| 一 利率上行壓股 | 核心 PCE 偏熱＋20 年標售疲弱 → 1 月升息定價（約 84%）再往上、30 年殖利率突破 5.40% → 估值壓縮，股債同跌 | ES 跌、ZB 也跌 | 30 年殖利率 5.40%／5.50%、ZB、20 年標售、核心 PCE |
+| 二 聖誕行情延續 | VIX 降到 17、AI 疑慮反轉＋季度結算後部位歸零 → 假期前避險了結、波動賣方回場 → 股小漲、VIX 續降 | ES 收在上週收之上（含持平） | VIX 守在 17.4 以下、NQ 不落後、HY 利差續收窄、信心指數 |
+| 三 反彈回吐、避險回流 | 4 天漲 5.8% 太快＋AI 融資疑慮再起或數據轉弱 → 漲幅回吐、資金回到公債 → 股跌債漲 | ES 跌、ZB 漲（含持平） | ES 跌破 12/17 收 7,253、NQ 落後、ZB 回到 107 以上、VIX 回到 20 以上 |
+
+**判定規則**（週一前定好，事後不改）：週四 12/24 美東 17:00 對 12/18 美東 17:00——ES 漲（含持平）→ 二；ES 跌且 ZB 跌 → 一；其餘 → 三。週四提早收盤，美東 17:00 的快照就是當天收盤價。
+
+**為什麼是這三個驅動**（判斷）：
+- 劇本一：利率是上週唯一「驅動到齊、但沒有傳導到股市」的機制（W51 劇本一不成立，30 年殖利率仍升到 5.37%）。本週的利率事件是 12/23 PCE 與 12/22 20 年期標售。股債 20 日相關 −0.48（債跌時股漲），所以照待驗證調整 W51-4，這個劇本不因利率事件加碼。
+- 劇本二：上週的反彈符合「危機解除後回補」的確認條件（VIX 期限回到正斜率、3 天漲幅沒有吐回），聖誕週的歷史案例也偏多。
+- 劇本三：研究頁〈AI 融資壓力時間表〉把 12/8～2/5 列為高壓測試段；上週的 AI 疑慮是被輝達消息反轉，不是消失。SKEW 147（極端）表示尾部避險需求仍高。
+
+### 機率怎麼來
+
+| | 劇本一 | 劇本二 | 劇本三 |
+|---|---|---|---|
+| ① 同狀態基準率（4 日窗口，VIX 14～22、前 5 日標普漲 ≥2／2.5／3%、股債 60 日相關為負，n=131／98／64，三門檻中位數） | 16.3% | 62.2% | 21.4% |
+| ② 再加「前 2 日像劇本二」（n=123／92／59） | 16.3% | 60.9% | 22.8% |
+| ③ ① ② 各半 | 16.3% | 61.6% | 22.1% |
+| 判斷 W52-1：聖誕週季節性（聖誕週 3／15／3 對全年窗口 17／59／25，差距取一半） | −1 | +6 | −5 |
+| 判斷：危機解除後回補框架的確認條件已滿足（n=1，觀察中） | 0 | 0 | 0 |
+| 判斷 W51-4（待驗證）：股債相關 −0.48，利率事件不加碼劇本一 | 0 | 0 | 0 |
+| 判斷：1 月升息約 84%、核心 PCE 共識 0.2% 已在價內 | 0 | 0 | 0 |
+| 判斷：SKEW 147、20 日實現波動 29%（92 百分位）、AI 融資高壓段 | 0 | 0 | 0 |
+| **初版機率** | **15%** | **68%** | **17%** |
+
+- 第二組（前 2 日像哪個劇本）幾乎全落在「像劇本二」（12/17、12/18 標普都漲），樣本跟第一組重疊很高，資訊量小，兩組結果幾乎一樣。
+- 不是 0 的加減只有 W52-1 一條，進帳本待驗證；其他幾條列出來是說明考慮過、為什麼不加：危機解除框架只有 1 次案例；風險指標偏高但上週已經反映在 VIX 的回落路徑；寧可少加也不要疊加同一件事。
+- 聖誕週的季節性扣掉窗口內有央行衝擊的 5 年後更偏劇本二（13/16），所以 +6 偏保守（判斷：n 小，不全加）。
+
+### 本週計分格（不加總）
+
+- 12/23 21:30 核心 PCE 月增：≤ 0.1% 偏冷 −1（支持劇本三）、0.2% 為 0、≥ 0.3% 偏熱 +1（支持劇本一）。共識 0.2%、前值 0.3%。
+- 色條只代表這個數據支持哪個劇本，判定一律看週四收盤的 ES、ZB。
+- 系統過去 5 次 PCE／GDP 合併公布（2026-07～11），公布後 30 分 ES 變動 −0.26%～+0.14%、ZB −0.28%～+0.23%，幅度都在一天的正常波動內，所以落點不另疊加數據效果。
+
+### 分岔檢查
+
+期間 4 個交易日，門檻＝0.5 個期間 1σ（ES 1.56%、NQ 2.14%、ZB 0.56%、USD/JPY 0.23%、VIX 11.7%）：
+
+| 對 | 分得開的資產 | 結果 |
+|---|---|---|
+| 一對二 | ES（差 1.62%）、NQ（2.31%）、USD/JPY（0.34%） | 3 項，過 |
+| 一對三 | ZB（差 1.86%）、USD/JPY（1.20%） | 2 項，過 |
+| 二對三 | ES（2.47%）、NQ（2.37%）、ZB（1.41%）、USD/JPY（0.85%）、VIX（17.1%） | 5 項，過 |
+
+**照實寫分不開的地方**：
+- 劇本一對三的美股中心只差 0.84%（ES −0.69% 對 −1.53%），分不開；兩者靠 ZB 方向分（判定規則本身），USD/JPY 的中心差雖過門檻，但兩條帶的標準差都在 1% 以上，重疊很大。週收若 ES 跌，判一或三幾乎只看 ZB 收在 106.47 之上或之下。
+- 黃金三條帶完全重疊（中心 +0.33%～+0.77%、標準差 1.7%～2.3%），這週不用黃金判斷劇本。
+- VIX 劇本一對二的中心差 5.6 個百分點，小於門檻，靠美股分。
+
+### 尾部清單（不在三個劇本的帶內）
+
+| 尾部 | 線 | 先例 | 會怎麼走 |
+|---|---|---|---|
+| 去槓桿型壓力日（股、債、金同跌） | 單日 ES ≤ −1.2% 且 ZB、黃金同跌 | W50 疊加區間（n=3） | ES −1.2～−3.2%、NQ −2.1～−4.1%、黃金 −1.5～−4.1%、VIX +10～+27% |
+| 30 年殖利率 5.50% | 上週最高 5.38%（12/17） | — | 劇本一放大，ZB 跌出劇本一帶下緣 |
+| VIX 30 | 上週收 17.39 | 2018 聖誕週 +41%（聯準會升息＋關門） | 本週沒有央行會議、政府撥款到 3/19，觸發條件不在（判斷） |
+| USD/JPY 163 以上 | 干預線 163.5～164.0（2026-07-30 干預位置） | 12/11 財務大臣「果斷行動」警告 | 干預日 USD/JPY −2.2～−2.7%（日銀案例庫） |
+| 假期週流動性 | 週四提早收 | — | 價格跳動放大，落點帶可能低估（判斷） |
+
+</details>
+
+<details markdown="block">
+<summary>各劇本 × 各資產落點與案例（同狀態窗口 n=131／98／64＋聖誕週 21 年）</summary>
+
+### 方法
+
+- **劇本的案例**＝同狀態、同特徵的歷史 4 日窗口：2005 起，起點 VIX 14～22（現在 17.39）、前 5 日標普漲 ≥ 2.0／2.5／3.0%（現在 +3.3%，三個相鄰門檻）、股債 60 日相關為負（現在 −0.32），去重疊。每個窗口用判定規則分給一個劇本。
+- **中心**＝三個門檻裡該劇本窗口中位數，再取中位數；**標準差**＝該劇本窗口的標準差，取三門檻中位數；**落點帶**＝中心 ± 標準差（約 68%），不再疊加週 1σ（標準差已含期間波動）。
+- 狀態最接近的 2 個窗口只列參考，不進中心（12/16 留一法實測：只用中位數的誤差較小）。
+- **事件疊加**：聖誕週只疊加在 VIX 劇本二（−3.0 個百分點，見下）；PCE／GDP 不疊加（系統 30 分反應 n=5 在 ±0.3% 內）。其餘各格調整「無」。
+- 資料：Yahoo Finance 日線（標普代表 ES、那指 100 代表 NQ、30 年殖利率換算 ZB〔ZB% ≈ −12.83 × 殖利率變動百分點〕、黃金期貨連續近月、USD/JPY、VIX）。
+
+### 各資產落點（上週收＝12/18 美東 17:00）
+
+#### ES 標普期貨（7,370）
+
+| 劇本 | 門檻 2／2.5／3 中位數 | 中心 | 標準差 | 落點帶 | 調整 |
+|---|---|---|---|---|---|
+| 一 利率上行壓股 | −0.69%／−0.86%／−0.65% | **−0.69%**（7,320） | ±0.82% | 7,259–7,380 | 無 |
+| 二 聖誕行情延續 | +0.94%／+0.98%／+0.93% | **+0.94%**（7,439） | ±0.75% | 7,384–7,495 | 無 |
+| 三 反彈回吐、避險回流 | −1.53%／−1.59%／−1.51% | **−1.53%**（7,257） | ±1.10% | 7,176–7,338 | 無 |
+
+#### NQ 那指期貨（28,112）
+
+| 劇本 | 門檻 2／2.5／3 中位數 | 中心 | 標準差 | 落點帶 | 調整 |
+|---|---|---|---|---|---|
+| 一 | −1.12%／−1.35%／−0.94% | **−1.12%**（27,796） | ±1.29% | 27,433–28,159 | 無 |
+| 二 | +1.18%／+1.18%／+1.18% | **+1.18%**（28,444） | ±1.18% | 28,113–28,775 | 無 |
+| 三 | −1.19%／−1.10%／−1.40% | **−1.19%**（27,778） | ±1.62% | 27,324–28,232 | 無 |
+
+#### ZB 30 年美債（106.47）
+
+| 劇本 | 門檻 2／2.5／3 中位數 | 中心 | 標準差 | 落點帶 | 調整 |
+|---|---|---|---|---|---|
+| 一 | −0.65%／−0.78%／−1.21% | **−0.78%**（105.64） | ±0.66% | 104.93–106.34 | 無 |
+| 二 | −0.33%／−0.33%／−0.22% | **−0.33%**（106.11） | ±1.01% | 105.04–107.19 | 無 |
+| 三 | +1.01%／+1.08%／+1.17% | **+1.08%**（107.62） | ±0.68% | 106.89–108.34 | 無 |
+
+#### 黃金（3,675）
+
+| 劇本 | 門檻 2／2.5／3 中位數 | 中心 | 標準差 | 落點帶 | 調整 |
+|---|---|---|---|---|---|
+| 一 | +0.38%／+0.32%／+1.09% | **+0.38%**（3,689） | ±2.34% | 3,603–3,775 | 無 |
+| 二 | +0.41%／+0.33%／+0.26% | **+0.33%**（3,687） | ±1.95% | 3,616–3,759 | 無 |
+| 三 | +0.85%／+0.76%／+0.77% | **+0.77%**（3,703） | ±1.68% | 3,641–3,765 | 無 |
+
+#### USD/JPY（161.78）
+
+| 劇本 | 門檻 2／2.5／3 中位數 | 中心 | 標準差 | 落點帶 | 調整 |
+|---|---|---|---|---|---|
+| 一 | +0.40%／+0.42%／+0.63% | **+0.42%**（162.45） | ±0.99% | 160.84–164.06 | 無（163.5 以上有干預風險，見尾部） |
+| 二 | +0.07%／+0.08%／−0.01% | **+0.07%**（161.90） | ±1.29% | 159.81–163.98 | 無 |
+| 三 | −0.45%／−0.81%／−0.78% | **−0.78%**（160.51） | ±1.18% | 158.60–162.43 | 無 |
+
+#### VIX（17.39）
+
+| 劇本 | 門檻 2／2.5／3 中位數 | 中心 | 標準差 | 落點帶 | 調整 |
+|---|---|---|---|---|---|
+| 一 | +3.02%／−0.31%／−0.35% | **−0.31%**（17.34） | ±9.07% | 15.76–18.91 | 無 |
+| 二 | −2.94%／−4.22%／−2.94% | **−5.94%**（16.36） | ±7.39% | 15.07–17.64 | 聖誕週疊加 −3.0 |
+| 三 | +11.15%／+11.35%／+11.08% | **+11.15%**（19.33） | ±11.09% | 17.40–21.26 | 無 |
+
+- VIX 劇本二的疊加：聖誕週案例裡起點 VIX < 18 且判劇本二的 8 次（2005、2010、2013、2014、2016、2019、2023、2025），VIX 中位數 −5.94%（−20.15、−14.52、−9.75、−9.57、−2.31、+0.72、+2.23、+3.74）；同狀態全年窗口的劇本二中心 −2.94%，差 −3.0 個百分點。這 8 次的窗口內沒有央行意外或財政僵局（2013 縮減購債、2024 鷹派降息都發生在起點日收盤前，不算窗口內）。
+
+### 機率的基準率
+
+| 門檻（前 5 日標普） | n | 劇本一 | 劇本二 | 劇本三 |
+|---|---|---|---|---|
+| 漲 ≥ 2.0% | 131 | 22（17%） | 77（59%） | 32（24%） |
+| 漲 ≥ 2.5% | 98 | 16（16%） | 61（62%） | 21（21%） |
+| 漲 ≥ 3.0% | 64 | 9（14%） | 43（67%） | 12（19%） |
+| 全部 4 日窗口（不分狀態） | 1,378 | 229（17%） | 811（59%） | 338（25%） |
+
+第二組（起點前 2 日像哪個劇本）：三個門檻裡前 2 日像劇本二的窗口分別有 123、92、59 個，劇本一／二／三是 21／71／31、15／56／21、9／38／12；前 2 日像劇本一或三的窗口每個門檻只有 2～6 個，所以第二組跟第一組幾乎一樣。
+
+### 參考：狀態最接近的窗口（門檻 2.5%，不進中心）
+
+| 劇本 | 窗口 | VIX | 前 5 日標普 | ES | NQ | ZB | 黃金 | USD/JPY | VIX |
+|---|---|---|---|---|---|---|---|---|---|
+| 一 | 2021-12-27→12-31 | 17.7 | +3.7% | −0.52% | −1.49% | −0.24% | +1.09% | +0.24% | −2.60% |
+| 一 | 2010-11-04→11-10 | 18.5 | +3.1% | −0.19% | 0.00% | −2.48% | +0.13% | +1.77% | −0.27% |
+| 二 | 2015-10-09→10-15 | 17.1 | +3.3% | +0.45% | +1.10% | +0.69% | +2.36% | −0.73% | −6.03% |
+| 二 | 2010-03-05→03-11 | 17.4 | +3.1% | +1.01% | +1.87% | −0.26% | −2.36% | +0.35% | +3.67% |
+| 三 | 2007-12-24→12-31 | 18.6 | +3.5% | −1.88% | −2.05% | +2.04% | +2.72% | −2.08% | +20.97% |
+| 三 | 2025-03-25→03-31 | 17.1 | +2.9% | −2.85% | −4.98% | +0.55% | +4.09% | −0.02% | +29.91% |
+
+### 聖誕週案例庫（聖誕節前最後 4 個交易日，2005–2025）
+
+知識庫〈聖誕週跨資產反應判讀框架〉（12/20 新建）。干擾由官方會議頁與有日期的報導查證。
+
+| 年 | 起點 VIX | 前 5 日 | 劇本 | ES | NQ | ZB | 黃金 | USD/JPY | VIX | 窗口內干擾 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2005 | 11.4 | −0.0% | 二 | +0.69 | +1.12 | +1.15 | −0.12 | −0.75 | −9.75 | 紐約地鐵罷工 |
+| 2006 | 10.6 | +0.7% | 一 | −0.82 | −2.37 | −0.67 | +0.83 | +0.83 | +7.17 | 日銀維持 |
+| 2007 | 22.6 | −1.5% | 二 | +2.85 | +4.88 | −0.96 | +1.22 | +0.80 | −17.84 | 大摩次貸減記、TAF 標售 |
+| 2008 | 47.3 | +1.3% | 一 | −1.93 | −1.69 | −1.13 | −1.45 | +1.39 | −6.61 | 日銀降息、車廠紓困 |
+| 2009 | 21.7 | −0.4% | 二 | +2.18 | +3.46 | −2.94 | −0.60 | +0.74 | −10.19 | 醫改、二房援助 |
+| 2010 | 16.1 | +0.3% | 二 | +1.03 | +0.54 | −0.85 | +0.10 | −1.23 | +2.23 | 起點日愛爾蘭降評 |
+| 2011 | 24.9 | −2.5% | 二 | +4.98 | +3.26 | −3.37 | +0.65 | +0.19 | −16.81 | 金正日死訊、歐央 LTRO |
+| 2012 | 15.6 | +1.3% | 三 | −1.39 | −1.75 | +0.91 | −0.65 | +0.57 | +14.58 | 財政懸崖 B 計畫撤回、日銀寬鬆 |
+| 2013 | 13.8 | +1.6% | 二 | +1.25 | +1.80 | +0.15 | −2.51 | +0.08 | −9.57 | 起點日縮減購債 |
+| 2014 | 16.8 | +1.3% | 二 | +1.00 | +0.36 | −0.28 | −1.77 | +1.28 | −14.52 | GDP 5.0% |
+| 2015 | 20.7 | −0.3% | 二 | +2.76 | +2.39 | −0.69 | +1.03 | −1.86 | −23.96 | 無明顯 |
+| 2016 | 11.7 | +0.2% | 二 | +0.06 | +0.10 | +0.06 | −0.75 | +0.43 | −2.31 | 柏林攻擊、日銀維持 |
+| 2017 | 9.5 | +1.1% | 一 | −0.25 | −0.74 | −1.14 | +1.05 | +0.67 | +3.88 | 稅改通過 |
+| 2018 | 25.6 | −3.4% | 三 | −7.66 | −9.12 | +0.98 | +1.46 | −1.97 | +41.01 | 聯準會升息、關門 |
+| 2019 | 12.6 | +1.6% | 二 | +1.01 | +1.39 | +0.15 | +1.80 | −0.15 | +0.72 | 彈劾、英央日銀維持 |
+| 2020 | 21.6 | +1.2% | 三 | −0.17 | −0.21 | +0.46 | −0.30 | +0.51 | −0.19 | 英國變種病毒 |
+| 2021 | 21.6 | −1.9% | 二 | +2.28 | +3.21 | −1.12 | +0.38 | +0.70 | −16.74 | Omicron、Manchin |
+| 2022 | 22.4 | −4.3% | 二 | +0.71 | −0.89 | −2.62 | +0.36 | −3.39 | −6.91 | 日銀放寬殖利率區間 |
+| 2023 | 12.6 | +2.6% | 二 | +0.30 | +0.28 | +0.19 | +1.40 | −0.46 | +3.74 | PCE 偏冷 |
+| 2024 | 27.6 | −3.5% | 二 | +2.86 | +2.77 | −1.36 | −0.67 | +1.57 | −48.33 | 起點日鷹派降息、PCE 偏冷 |
+| 2025 | 16.9 | −1.8% | 二 | +2.32 | +2.55 | +0.01 | +3.17 | +0.38 | −20.15 | 日銀升息、GDP 4.3% |
+
+- 劇本次數 一 3、二 15、三 3（n=21）；扣掉窗口內有央行政策衝擊的 5 年（2008、2011、2012、2018、2022）後 一 2、二 13、三 1（n=16）。干擾沒有把劇本二灌水，反而是干擾年才出現劇本三。
+- 中位數：ES +1.00%、NQ +0.54%、ZB −0.67%、黃金 +0.36%、USD/JPY +0.43%、VIX −6.91%（全年 4 日窗口：ES +0.30%、VIX −0.97%）。
+- 用法：季節性只用在機率（W52-1）與 VIX 劇本二；其他資產的中心用同狀態窗口，不再疊加聖誕週（兩者的 ES 劇本二中心 +0.94% 與聖誕週全體 +1.00% 已經接近，判斷：再疊會重複算）。
+- 起點 VIX 15～18、前 5 日漲的年份：2010（ES +1.03%）、2012（−1.39%，財政懸崖談判破局）、2014（+1.00%）。沒有財政或央行意外的兩次都是劇本二、ES 約 +1.0%；有觸發的那次是劇本三。
+
+</details>
+
+<details markdown="block">
+<summary>背景：W51 結果、系統讀數、選擇權隱含、知識庫、相關性</summary>
+
+### 現況（12/18 美東收盤）
+
+**上週（W51）結果**：劇本二「超跌反彈」成立，方向對、幅度錯（ES 對 12/15 收 +5.79%，劇本二中心 +1.88%）。觸發是 12/17 輝達 +12% 帶動的 AI 疑慮反轉，加上 12/18 四巫日；長端殖利率照樣上行，但沒有壓到股市。日銀 12/18 以 7 比 2 升到 1.50%（12/21 生效），植田不給步調，日圓當天只動 +0.17%。
+
+| 資產 | 12/18 收 | 週漲跌（對 12/11） | 本週 1σ（4 天） |
+|---|---|---|---|
+| ES | 7,370 | +3.11% | 7,140–7,600 |
+| NQ | 28,112 | +5.61% | 26,908–29,315 |
+| ZB | 106.47 | −1.19% | 105.28–107.66 |
+| 黃金 | 3,675 | −2.09% | 3,550–3,800 |
+| USD/JPY | 161.78 | +0.25% | 161.02–162.54 |
+| VIX | 17.39 | −25.2% | 13.31–21.47 |
+
+- 財政部收盤殖利率（12/18）：2 年 4.81%、10 年 4.98%、30 年 5.37%；對 12/11 分別 +7、+10、+11bp。
+- 美元指數 106.45（週 +0.90%，連八週漲）；原油 81.07（週 +5.4%，油輪遇襲）。
+- 現貨標普 7,301.33，12/16～18 連三天單日漲逾 1%，2025 年 4 月以來最強的三天。
+- 1σ＝近 20 個交易日日報酬標準差 × √4（本週 4 個交易日）。ES 的 20 日實現波動 29.3%（系統，12/18），是一年的 92.6 百分位，所以 1σ 比平常寬。
+
+### 主軸：反彈之後的聖誕週
+
+- **沒有央行決議**：聯準會 12/9 已升到 4.00–4.25%，下一次 1/27–28；FedWatch 1 月再升 1 碼約 84%（12/18 二手引述，12/15 約 80%；CME 原站待補）。歐央 12/17 升到存款利率 2.75%，英央 12/17 以 5 比 4 維持 4.00%，日銀 1.50% 自 12/21 生效（會後定價 3 月再升約 65%）。
+- **數據集中在 12/23（台北 21:30）**：GDP 第三季第三次估計（共識 4.3%）、11 月 PCE（整體月增 0.0%、年增 3.7%；核心月增 0.2%、年增 3.3%）、所得與支出、耐久財；23:00 新屋銷售。12/22 23:00 諮商會信心（共識 102.0、前值 103.3）。系統經濟日曆本週只有 20 年標售一筆，日程以官方（BEA、Census、Conference Board、TreasuryDirect）為準。
+- **公債供給**：20 年期增額 130 億（12/22，台北 12/23 02:00）、2 年浮動利率 280 億與 5 年 TIPS 240 億（12/23）；2／5／7 年期在 12/28～29，不在本週（12/24 公告金額）。
+- **休市**：美股 12/24 13:00（美東）提早收、12/25 休市；SIFMA 建議美債 12/24 14:00 提早收；CME 股價指數期貨 12/24 12:15（芝加哥）提早收。
+- **財政**：政府撥款已延到 2027-03-19，本週沒有關門期限（2018 聖誕週的觸發之一不在）。
+- **財報**：只有 Paychex、KB Home。
+
+### 用到的系統知識
+
+| 來源 | 重點 | 用在 |
+|---|---|---|
+| 知識庫：聖誕週跨資產反應判讀框架（12/20 建，n=21） | 劇本二 15/21（扣掉央行衝擊年 13/16）；劇本三的 3 次都有明確觸發；起點 VIX<18 的劇本二 VIX 中位數 −5.9% | 機率 W52-1、VIX 劇本二疊加 |
+| 知識庫：危機解除後回補與 Risk-On 判讀框架（觀察中，n=1） | 確認＝VIX 期限回到正斜率、3 天漲幅不吐回、根本原因事件後撐住；失效＝跌破上週五低點、VIX 回到上週五收以上、黃金與美債一起漲 | 劇本二確認、劇本三的每天看 |
+| 知識庫：買預期賣事實（驗證 23、否證 1） | 預期中的事件公布後走勢常反向 | PCE 符合共識時的讀法（判斷） |
+| 知識庫：數據前的部位布局（引用 262 次、信心 0.8） | 重要數據前先布局 | 12/22～23 的走勢只記不判 |
+| 研究頁〈AI 融資壓力時間表〉（11/27） | 12/8～2/5 是高壓測試段（價格與利差波動）；融資真正卡住最可能 2027-10～2028-01 | 劇本三的驅動 |
+| 去槓桿監控（12/18） | 脆弱度低、「已降溫」（12/15～17 防禦中）；HY 利差 28 天 +37bp（12/15 +46bp）；市場溫度 43.6 | 劇本二確認中、尾部 |
+| 風險環境指數（12/18） | 32.6 防禦（12/15～17 Risk-Off 22.7～24.5） | 劇本二確認中 |
+| 市場狀態（12/18） | B（MOVE 87） | — |
+| 選擇權情緒（12/18） | VIX9D 14.29＜VIX 17.39＜VIX3M 20.29（正斜率）；SKEW 147.4（極端） | 劇本二確認；劇本三尾部 |
+| 評分矩陣（最後一筆 12/17） | ES −4.41、NQ −5.44、ZB +1.34、黃金 −1.25、VIX +3.39、流動性 −7.25 | 只當背景：反映 12/15 前的跌勢（判斷） |
+| PCE／GDP 公布反應（系統，2026-07～11，n=5） | 30 分 ES −0.26～+0.14%、ZB −0.28～+0.23% | 落點不疊加數據效果 |
+
+- W51 每日紀錄也是系統知識：權重 15／52／33 → 8／89／2 → 6／94／0 → 2／98／0；兩項新的待驗證調整（W51-3 AI 疑慮型反彈的幅度、W51-4 負相關時利率不壓股）本週都會遇到。
+
+### 選擇權隱含（12/24 到期價平，12/18 美東收盤前快照）
+
+| 資產 | 價平 IV | 到期前幅度（約 5.9 個日曆日） | 劇本加權的週收分布 |
+|---|---|---|---|
+| ES | 11.6% | ±1.48% | 中心 +0.28%、標準差約 1.30% |
+| NQ | 16.7% | ±2.13% | — |
+| ZB | 8.5% | ±1.08% | 中心 −0.16%、標準差約 1.09% |
+
+- ES 的隱含幅度比劇本加權的分布略寬（判斷：假期週的隱含波動通常帶風險溢酬）；ZB 兩者幾乎一樣。落點帶沒有因為選擇權調整。
+
+### 各資產
+
+- **美股**：ES 7,370、NQ 28,112。上週的漲幅一半以上在 12/17（輝達、AI 用量消息），12/18 四巫日續漲；美光財報後 −6% 沒有擋住大盤。本週劇本二的帶（ES 7,384～7,495）比上週收高，劇本三的帶（7,176～7,338）在 12/17 收（7,253）附近。
+- **美債**：ZB 106.47、30 年 5.37%。上週最高 5.38%（12/17），5.40% 是本週的第一道線、5.50% 是尾部線。股債 20 日相關 −0.48：債跌時股漲，利率上行目前是風險偏好的結果（W51-4 待驗證）。
+- **黃金**：3,675，上週 −2.1%（美元連八週漲、避險需求退潮）。三個劇本的黃金帶完全重疊，本週不靠黃金判斷。
+- **日圓**：USD/JPY 161.78。日銀升息後日圓沒有升，靠的是美債殖利率與美元；163.5～164.0 是 7/30 干預位置，12/11 財務大臣曾警告「果斷行動」。12/23 日銀 10 月會議紀要、12/25 東京 CPI（週收後）。
+- **VIX**：17.39，一週從 25.4 降到 17.4。劇本三的帶從 17.40 起，VIX 回到上週收以上就是劇本三的方向（危機解除框架的失效條件之一）。
+
+### 相關性
+
+| 組合 | 數值 | 讀法 |
+|---|---|---|
+| ES–ZB 20 日（系統，12/18） | −0.48 | 負相關加深（12/11 −0.37、12/15 −0.29）：債跌股漲，股債同跌（劇本一）的基準條件不利 |
+| 標普–ZB 60 日（Yahoo 日線換算，12/18） | −0.32 | 機率的狀態條件（取股債負相關的窗口） |
+
+### 壓力日
+
+- W51 五天沒有股、債、金同跌的去槓桿型壓力日；W50 的疊加區間（n=3）仍待驗證。系統訊號「NQ 與黃金 10 日內同跌 2 天」有亮，但都不是三者同跌（判斷：不算壓力日）。
+
+</details>
+
+<details markdown="block">
+<summary>執行計畫：日曆、檢查點、盯盤價位、本週要驗證的調整</summary>
+
+### 檢查點（台北時間）
+
+| 時間 | 事件 | 看什麼 | 動作 |
+|---|---|---|---|
+| 12/21 09:00 | 中國 LPR | 1 年 3.0%、5 年 3.5%（預期不變） | 只記錄 |
+| 12/21 21:30 | 芝加哥 Fed 全國活動指數 | 共識待補 | 只記錄 |
+| 12/22 06:30 | 週間更新 | 週一收盤、劇本對照第 1 天 | 更新報價、加一欄 |
+| 12/22 23:00 | 諮商會消費者信心 | 102.0（前值 103.3） | 只記錄 |
+| 12/23 02:00 | 20 年期增額標售 130 億 | 得標利率對發行前、投標倍數 | 只記錄（劇本一的訊號） |
+| 12/23 06:30 | 週間更新 | 週二收盤、劇本對照第 2 天 | 更新 |
+| 12/23 21:30 | GDP、PCE、所得支出、耐久財 | 核心 PCE 月增 0.2%（前值 0.3%） | PCE 色條 |
+| 12/23 23:00 | 新屋銷售 | 64.9 萬（前值 70.1 萬） | 只記錄 |
+| 12/24 06:30 | 週間更新 | 週三收盤、PCE 當天的讀法 | 更新 |
+| 12/24 21:30 | 初領失業金 | 前值 18.1 萬（共識待補） | 只記錄 |
+| 12/25 02:00 | 美股提早收（13:00 美東） | 週收＝12/24 美東 17:00 快照 | — |
+| 12/25 06:30 | 週收回填 | 機械判定劇本、記分卡 | 回填 |
+
+- 排程照舊是台北週二～週六 06:30；12/26（週六）那次沒有新收盤（12/25 休市），只補待補項。
+- 事件當天的讀法等美東 17:00 收盤後再定；盤中只記過程。PCE 只記公布前後 30 分與當天收盤，不計分、不加總。
+
+### 盯盤價位
+
+| 資產 | 上週收 | 價位 | 意義 |
+|---|---|---|---|
+| ES | 7,370 | 7,384～7,495 | 劇本二落點帶（中心 7,439） |
+| ES | 7,370 | 7,253 | 12/17 收；跌破＝劇本三的訊號 |
+| ES | 7,370 | 7,176～7,338 | 劇本三落點帶（中心 7,257） |
+| ES | 7,370 | 7,140／7,600 | 週 1σ |
+| NQ | 28,112 | 28,113～28,775／27,324～28,232 | 劇本二／三落點帶 |
+| ZB | 106.47 | 106.47 | 上週收：ES 跌時判一或三的分界 |
+| ZB | 106.47 | 107.0 | 劇本三的每天看 |
+| ZB | 106.47 | 104.93～106.34／106.89～108.34 | 劇本一／三落點帶 |
+| 30 年殖利率 | 5.37% | 5.40%／5.50% | 劇本一的線／尾部線 |
+| VIX | 17.39 | 17.40 | 劇本三落點帶下緣＝上週收 |
+| VIX | 17.39 | 20／30 | 劇本三的每天看／尾部線 |
+| USD/JPY | 161.78 | 163.5～164.0 | 7/30 干預位置 |
+| USD/JPY | 161.78 | 161.02／162.54 | 週 1σ |
+| 黃金 | 3,675 | 3,550／3,800 | 週 1σ（三個劇本的帶重疊，不判劇本） |
+
+### 本週要驗證的調整
+
+| 調整 | 目前 | 本週怎麼驗 |
+|---|---|---|
+| W50-1 落點分兩欄記 | 觀察 2/2 | 本週沒有單一事件窗口（PCE 不計分），只記週收；不計次 |
+| W50-2 壓力日疊加區間 | 待驗證 0 次 | 遇到股、債、金同跌的壓力日才記 |
+| W50-3 黃金另看壓力日 | 待驗證 0 次 | 同上 |
+| W50-4 日圓換算加美元指數 | 觀察 1/2 | 週收比兩項式與只用 ZB 的誤差 |
+| W51-1 大跌週後反彈遇打折訊號取 0 | 觀察 0/1 | 本週不是大跌週後；不計次 |
+| W51-2 同步升息週加碼劇本一 | 觀察 0/1 | 本週沒有央行決議；不計次 |
+| W51-3 AI 疑慮型下跌後的反彈幅度 | 待驗證 | 本週不是下跌後的反彈劇本；若週中 AI 消息主導再記 |
+| W51-4 負相關深時利率不壓股 | 待驗證 | ES–ZB 20 日相關 −0.48；記週收判定是否為劇本一 |
+| W52-1 聖誕週季節性 | 待驗證 | 週收是否判劇本二；VIX 是否落在劇本二帶（15.07～17.64） |
+
+- 採用門檻：同一項驗證 ≥ 3 次且成立 ≥ 2/3 採用；≥ 3 次且成立 ≤ 1/3 否決；其餘繼續觀察。
+
+</details>
+
+<details markdown="block">
+<summary>資料來源與方法</summary>
+
+### 資料來源與方法
+
+- **價格**：個人交易系統的行情快照（美東 17:00 收盤；盤中每 30 分）。上週收＝12/18 美東 17:00；週收＝12/24 美東 17:00（提早收盤日，該快照＝收盤價）。ES、NQ 為 3 月合約，黃金 2 月合約。
+- **1σ**：近 20 個交易日日報酬的標準差 × √4（本週 4 個交易日）。
+- **劇本案例**：Yahoo Finance 日線 2004-06～2026-12-18（標普 ^GSPC、那指 100 ^NDX、30 年殖利率 ^TYX、黃金期貨 GC=F、USD/JPY、VIX）。ZB＝−12.83 × 30 年殖利率變動（百分點），係數來自 W51 系統快照實測（R²=0.949）。窗口＝4 個交易日，去重疊；狀態＝起點 VIX 14～22、前 5 日標普漲 ≥ 2.0／2.5／3.0%、標普與 ZB 的 60 日相關為負。中心＝三門檻該劇本中位數的中位數，寬度＝標準差。
+- **聖誕週案例**：同一份日線，每年聖誕節前最後 4 個交易日（2005–2025，n=21）；同週干擾由研究代理查證聯準會（federalreserve.gov 歷年 FOMC 頁）、日銀（boj.or.jp 歷年決議頁）、英國央行 12 月決議頁、日本財務省外匯干預紀錄，以及有日期的報導（CBS、NPR、PBS、CNBC、Bloomberg、Reuters 轉載等）。已寫成知識庫〈聖誕週跨資產反應判讀框架〉（12/20）。
+- **公布反應**：系統 PCE／GDP 合併公布 2026-07～11 共 5 次，公布前一根到公布後 30 分。
+- **選擇權隱含**：系統隱含波動曲面，12/24 到期的價平 IV（12/18 美東收盤前的固定時點），幅度＝IV × √(5.9／365)。
+- **系統讀數**：去槓桿監控、風險環境、市場狀態、選擇權情緒（12/18）；評分矩陣最後一筆 12/17。
+- **日程（官方）**：[BEA 發布日程](https://www.bea.gov/news/schedule)（GDP、所得支出 12/23 08:30 美東）、[Census 經濟指標日程](https://www.census.gov/economic-indicators/calendar-listview-2026.html)（耐久財、新屋銷售 12/23）、[Conference Board 消費者信心](https://www.conference-board.org/topics/consumer-confidence/)（12/22 10:00 美東）、[TreasuryDirect 標售查詢](https://www.treasurydirect.gov/TA_WS/securities/search?startDate=2026-12-18&endDate=2026-12-31&format=json)、[財政部 Q4 暫定標售日程](https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ42026.pdf)、[SIFMA 聖誕假期債市建議](https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-the-christmas-day-and-u-k-boxing-day-holidays-2026)（12/11）、[日銀會議日程](https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm)、[總務省 CPI 日程](https://www.stat.go.jp/english/data/cpi/1582.html)、[勞工部初領新聞稿](https://www.dol.gov/ui/data.pdf?release=20261210)（12/17 版）。
+- **預期值**：[Global-View 聖誕週預告](https://global-view.com/gv-radar-christmas-week-pce/)（12/19）、[Trading Economics 週曆](https://tradingeconomics.com/articles/12182026183700.htm)（12/18）、[Schaeffer's 下週預告](https://www.schaeffersresearch.com/content/news/2026/12/17/the-week-ahead-inflation-gdp-data-close-out-christmas-week)（12/17）。
+- **上週事實**：[日銀 12/18 聲明](https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf)、[investingLive：日銀 7–2 升息後的訊號](https://investinglive.com/central-banks/bank-of-japan-signals-more-rate-hikes-after-7-2-vote-how-soon-is-the-next-one-alt-headlines/)（12/18）、[tradingnews：日銀升到 1.5% 後的 USD/JPY](https://www.tradingnews.com/news/usd-jpy-holds-161-40-after-boj-1-5-hike-ueda-silence-puts-162-25-usd-target-in-play)（12/18）、[bondstats 12/18 殖利率](https://www.bondstats.org/daily/2026-12-18/)、[vistapglobal 週收摘要](https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p/)（12/18）、[Investing.com：四家央行與 2027 利率展望](https://investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579)（12/18，FedWatch 二手引述）、[NPR：撥款延到 3/19](https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote)（12/11）。
+- **公開日曆**：週日早上執行時，公開經濟日曆還是上一週的檔，系統日曆本週只有 20 年標售一筆，所以日程以官方與上面幾篇有日期的預告稿為準。
+- **待補**：CME FedWatch 原站讀數（無人值守不開瀏覽器）、芝加哥 Fed 指數與里奇蒙 Fed 的共識與前值、個人所得支出前值、20 年標售的發行前利率、初領失業金共識、CME 公債期貨 12/24 的收盤鐘點、日銀紀要公布鐘點。週間更新補。
+- **限制**：同狀態窗口 n=64～131、聖誕週只有 21 次；劇本三的聖誕週案例 3 次都有特殊觸發，樣本外不一定適用；黃金連續近月有換月價差；ZB 用殖利率換算，不是期貨實價；假期週流動性薄，落點帶可能低估波動。
+
+</details>
+
+> 本文是個人研究與追蹤紀錄，不構成任何投資建議。
+{: .prompt-warning }
+
+<script>
+(function(){function o(){var h=decodeURIComponent(location.hash.slice(1));if(!h)return;var t=document.getElementById(h);if(!t)return;
+var d=t.closest('details');while(d){d.open=true;d=d.parentElement?d.parentElement.closest('details'):null;}t.scrollIntoView();}
+window.addEventListener('hashchange',o);document.addEventListener('DOMContentLoaded',o);})();
+</script>
